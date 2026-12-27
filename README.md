@@ -30,6 +30,10 @@ With FFmpeg and ffprobe installed, run `node tools/validate.cjs --media` to deco
 - For a new deployment domain, set `origin` in `build.cjs` before building. Serve the contents of `dist/` from the domain root.
 - Existing videos and turntable images are included. Optional film generation uses `@napi-rs/canvas` 0.1.100 and FFmpeg. See `tools/posters.cjs` for the native dependencies to recreate turntable frames.
 
+## Footer story
+
+The [footer animation](https://genx-solutions-motion-lab.black-grass-2345.chatgpt.site/#story) follows a fictional bakery. Edit the chapter copy in `tools/story.cjs` and rebuild. The illustrations, timing and responsive layout live in `dist/story.js` and `dist/story.css`. The player pauses outside the viewport and starts paused for reduced motion. Select a chapter or use the arrow keys with a chapter focused.
+
 ## Publish a vacancy
 
 Edit `tools/vacancies.json`, run `node build.cjs`, check the result locally and deploy the updated `dist/` directory. The list starts empty and accepts general applications. Every entry in this file is public. Keep drafts and applicant information out of Git.

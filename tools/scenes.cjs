@@ -57,7 +57,7 @@ module.exports=(catalog,esc,route)=>{
   <div class="dlg-content">
    <div class="dlg-bar"><a class="brand" href="/"><img alt="GenX Solutions home" width="1050" height="146" src="/assets/genx.png"></a><button class="circle" data-close aria-label="Close menu"><i data-i="x"></i></button></div>
    <div class="sitemap-grid">
-    <div class="big-links"><a href="/">Home</a><a href="/services/">Services</a><a href="/#projects">Projects</a><a href="/#process">Process</a><a href="/#about">About</a><a href="/careers/">Careers</a><a href="/technologies/">Technologies</a></div>
+    <div class="big-links"><a href="/">Home</a><a href="/services/">Services</a><a href="/#projects">Projects</a><a href="/#process">Process</a><a href="/technologies/">Technologies</a><a href="/#about">About</a><a href="/careers/">Careers</a></div>
     <div class="deep-links">${catalog.map((d,i)=>`<a href="${route(d)}"><img loading="lazy" width="60" height="60" alt="" src="/assets/form-${i+1}.webp">${esc(d.name)}</a>`).join('')}</div>
    </div>
    <button class="btn solid" data-brief>Start a project<i data-i="plus"></i></button>

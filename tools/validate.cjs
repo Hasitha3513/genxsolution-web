@@ -50,6 +50,24 @@ for(const {path,kind} of pages){
  }
 }
 const home=sources.get('/');
+assert(home.indexOf('id="process"')<home.indexOf('id="technologies"'));
+assert(home.indexOf('id="technologies"')<home.indexOf('id="about"'));
+for(const {path} of pages.filter(p=>!p.path.startsWith('/projects/'))){
+ const page=sources.get(path);
+ const nav=page.match(/<nav id="nav"[^>]*>([\s\S]*?)<\/nav>/)[1];
+ const menu=page.match(/<div class="big-links">([\s\S]*?)<\/div>/)[1];
+ for(const links of [nav,menu]){
+  assert.match(links,/Process<\/a><a href="\/technologies\/"[^>]*>Technologies<\/a><a [^>]*>About<\/a>/);
+  assert(links.includes('href="/careers/"'),path);
+ }
+ if(['/careers/','/technologies/'].includes(path))assert(nav.includes('href="'+path+'" class="current" aria-current="page"'));
+ const footer=page.match(/<footer[^>]*>([\s\S]*?)<\/footer>/)[1];
+ assert(!/href="\/(careers|technologies)\//.test(footer),path);
+ assert(footer.includes('id="story"')&&page.includes('src="/story.js"')&&page.includes('href="/story.css"'),path);
+ assert.equal((footer.match(/class="gx-chapter"/g)||[]).length,7,path);
+ assert.equal((footer.match(/<button type="button" aria-label=/g)||[]).length,7,path);
+}
+console.log('Main navigation, section order and all seven story chapters verified.');
 const areas=require('./technologies.cjs'),marks=require('./technology-marks.json');
 const tech=sources.get('/technologies/'),tools=areas.flatMap(a=>a.tools),files=new Map();
 assert.equal(new Set(tools).size,tools.length,'Duplicate technology');

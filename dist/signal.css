@@ -350,16 +350,23 @@
  .panorama *,.network *,.rail,.step-line,.etched *{animation:none!important;transition:none!important}
 }
 
-/* Room for Careers next to About, including the centered mark on the cover. */
+/* Leave a clear space around the centered cover logo. */
 @media(min-width:721px){#sitemap .big-links a{font-size:clamp(2.45rem,4.4vw,4rem);line-height:1.15}}
 @media(min-width:961px){
- #header:not(.over-photo) .bar{display:flex;justify-content:space-between}
- #header:not(.over-photo) .bar nav{gap:clamp(13px,2vw,40px)}
- [data-mode=ion] #header.over-photo nav a{padding-inline:clamp(8px,.91vw,20px);font-size:clamp(.82rem,.97vw,1.02rem)}
+ #header .bar{display:flex;justify-content:space-between}
+ #header:not(.over-photo) .bar nav{gap:clamp(14px,1.8vw,38px)}
+ [data-mode=ion] #header.over-photo .bar{display:flex;gap:clamp(9px,1vw,22px)}
+ #header.over-photo .brand{position:absolute;left:50%;transform:translateX(-50%);top:0}
+ #header.over-photo nav{flex:1;gap:clamp(5px,.45vw,12px)}
+ #header.over-photo nav a:nth-child(5){margin-left:auto}
+ [data-mode=ion] #header.over-photo nav a{padding-inline:clamp(9px,.94vw,22px);font-size:clamp(.9rem,1.04vw,1.04rem)}
 }
-@media(min-width:961px) and (max-width:1090px){
- #header:not(.over-photo) .bar nav{gap:12px}
- [data-mode=ion] #header .bar nav a{font-size:.86rem}
- [data-mode=ion] #header.over-photo nav a{padding-inline:6px;font-size:.78rem}
+@media(min-width:961px) and (max-width:1180px){
+ #header:not(.over-photo) .bar nav{gap:clamp(12px,1.4vw,18px)}
+ [data-mode=ion] #header .bar nav a{font-size:.9rem}
+ [data-mode=ion] #header.over-photo .bar nav a{padding-inline:clamp(7px,.8vw,10px);font-size:.875rem}
+ [data-mode=ion] #header .talk{padding-inline:15px;font-size:.875rem}
+ [data-mode=ion] #header .talk .ic{display:none}
+ [data-mode=ion] #header .bar .brand{width:clamp(146px,15vw,174px)}
 }
-@media(max-width:550px){.foot{justify-content:flex-start;column-gap:18px;row-gap:1px}}
+@media(max-width:400px){#sitemap .big-links a{font-size:clamp(1.25rem,6vw,1.5rem)}}

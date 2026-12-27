@@ -4,6 +4,7 @@ const lab=require('./tools/labs.cjs');
 const order=[9,3,6,1,7,8,0,2,4,5];
 const featured=order.map(i=>catalog[i]);
 const company=require('./tools/company.cjs');
+const storyFooter=require('./tools/story.cjs');
 const home=fs.readFileSync('tools/home.html','utf8').replace('<!-- service options -->',featured.map(d=>'<option>'+esc(d.type)+'</option>').join(''));
 const origin='https://genx-solutions-motion-lab.black-grass-2345.chatgpt.site';
 function esc(s){return s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;')}
@@ -80,6 +81,7 @@ ${metadata(p)}
 <link rel="stylesheet" href="/cinema.css">
 <link rel="stylesheet" href="/signal.css">
 <link rel="stylesheet" href="/technology.css">
+<link rel="stylesheet" href="/story.css">
 <script>
 const ui=document.documentElement;
 if(matchMedia('(prefers-reduced-motion: reduce)').matches||navigator.connection?.saveData)ui.classList.add('still');
@@ -99,13 +101,13 @@ ${scenes.drawer}
 <main id="main">
 ${html}
 </main>
-<footer><div class="wrap foot">${brand}<a href="/services/">All services</a><a href="/careers/">Careers</a><a href="/technologies/">Technologies</a><a href="#top">Back to top</a></div></footer>
+${storyFooter(brand, "All services")}
 ${d?brief.replace('<option>'+esc(d.type)+'</option>','<option selected>'+esc(d.type)+'</option>'):brief}
 </body></html>`;
 }
 function companyPage(p){
  let top=header.replace(' class="current" aria-current="true"','');
- if(p.company!=='technologies')top=top.replace('href="/careers/"','href="/careers/" class="current" aria-current="page"');
+ top=top.replace(`href="${p.path}"`,`href="${p.path}" class="current" aria-current="page"`);
  return `<!doctype html>
 <html lang="en" data-mode="ion">
 <head>
@@ -119,6 +121,7 @@ ${metadata(p)}
 <link rel="stylesheet" href="/cinema.css">
 <link rel="stylesheet" href="/signal.css">
 <link rel="stylesheet" href="/technology.css">
+<link rel="stylesheet" href="/story.css">
 <link rel="stylesheet" href="/company.css">
 <script src="/shared.js" defer></script>
 <script src="/company.js" defer></script>
@@ -129,7 +132,7 @@ ${p.company==='technologies'?'':'<script src="/careers.js" defer></script>'}
 ${top}
 ${scenes.drawer}
 <main id="main">${company.content(p)}</main>
-<footer><div class="wrap foot">${brand}<a href="/services/">Services</a><a href="/careers/">Careers</a><a href="/technologies/">Technologies</a><a href="#top">Back to top</a></div></footer>
+${storyFooter(brand, "Services")}
 ${brief}
 </body></html>`;
 }
@@ -253,7 +256,7 @@ ${scenes.next(d)}
 ${cta('Tell us about your project.')}`
 }
 const detailLinks=featured.map((d,i)=>`<details data-shape="${order[i]}"${i===0?' open':''}><summary><i data-i="${d.icon}"></i>${esc(d.name)}</summary><p>${esc(d.lead)}<a class="detail-link" href="${route(d)}">Explore ${esc(d.name)}</a></p></details>`).join('\n      ');
-write('/',home.replace('<!-- stack -->',company.stack).replace('<!-- landscape -->',scenes.hero).replace('<!-- projects -->',require('./tools/projects.cjs').gallery).replace('<!-- service network -->',scenes.network(true)).replace('<!-- site menu -->',scenes.drawer).replace('<!-- metadata -->',metadata(pages[0])).replace('<!-- home services -->',detailLinks));
+write('/',home.replace('<!-- story footer -->',storyFooter(brand.replace('href="/"','href="#home"'))).replace('<!-- stack -->',company.stack).replace('<!-- landscape -->',scenes.hero).replace('<!-- projects -->',require('./tools/projects.cjs').gallery).replace('<!-- service network -->',scenes.network(true)).replace('<!-- site menu -->',scenes.drawer).replace('<!-- metadata -->',metadata(pages[0])).replace('<!-- home services -->',detailLinks));
 for(const page of pages.slice(1))write(page.path,page.company?companyPage(page):page.project?require("./tools/workspaces.cjs")(page,metadata(page)):shell(page,page.service?service(page.service):directory()));
 write('/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

@@ -1,12 +1,12 @@
 'use strict';
 const services=[['blocks','Custom software'],['spark','AI solutions'],['sensor','IoT solutions'],['phone','Mobile apps'],['game','Game development'],['speaker','Digital marketing'],['code','Web development'],['layers','Business systems'],['pen','UI/UX design'],['cloud','Cloud solutions']];
 $('#ticker').innerHTML=('<div class="belt">'+services.map(([s,t])=>'<span>'+icon(s)+t+'</span>').join('')+'</div>').repeat(3);
-const navLinks=all('#nav a').filter(a=>a.hash||a.pathname==='/services/');
+const navLinks=all('#nav a').filter(a=>a.hash||a.dataset.section||a.pathname==='/services/');
 function markScroll(){
  const over=$('.panorama').getBoundingClientRect().bottom>100;
  $('#header').classList.toggle('over-photo',over);
  $('#header').classList.toggle('scrolled',scrollY>20&&!over);
- const sel=navLinks.filter(a=>$(a.hash||'#services').getBoundingClientRect().top<innerHeight*.43||scrollY+innerHeight>=document.body.offsetHeight-3).pop();
+ const sel=navLinks.filter(a=>$(a.dataset.section||a.hash||'#services').getBoundingClientRect().top<innerHeight*.43||scrollY+innerHeight>=document.body.offsetHeight-3).pop();
  navLinks.forEach(a=>a.classList.toggle('current',a===sel));
 }
 addEventListener('resize',markScroll);addEventListener('scroll',markScroll,{passive:true});markScroll();
