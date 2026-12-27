@@ -1,0 +1,58 @@
+body{--pad:5vw;--frame:1460px;padding-bottom:11vh}
+header,.masthead,.summary,.key,#history li{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+header{height:90px;border-bottom:1px solid var(--line);margin-bottom:54px!important}
+header>a:last-child{min-height:44px}
+h1{font-size:clamp(2.85rem,5vw,5.1rem);margin:12px 0}
+h2{font-size:clamp(1.55rem,2.3vw,2.5rem);margin:0 0 12px;letter-spacing:-.04em}
+p{color:var(--muted);line-height:1.65}
+.masthead .btn{min-height:48px}
+.notice{max-width:83ch;margin:10px 0 36px}
+.notice strong,.warn{color:#ffd180}
+.summary{margin:14px 0 18px}
+#status{color:var(--fg);font-weight:700}
+.key{font-size:.94rem;gap:17px}
+.pass{color:#b4edb3}.fail{color:#ff9397}.skipcheck{color:#b5bcc3}
+#matrix{overflow:auto;padding-bottom:8px}
+table{width:100%;border-spacing:5px;table-layout:fixed;min-width:1050px}
+th,td{padding:0;font-size:.93rem}
+thead th{color:var(--muted);height:40px;font-weight:400;letter-spacing:-.01em}
+tr th:first-child{width:185px;background:var(--bg);position:sticky;left:0;text-align:left;z-index:2;box-shadow:-8px 0 var(--bg)}
+tbody th a{justify-content:flex-start;min-height:45px;width:100%;font-size:1rem}
+a:hover{color:var(--acc)}
+td button{width:100%;height:47px;border-radius:6px;font-size:1.14rem;font-weight:700}
+td .pass{background:#173527}
+td .warn{background:#453619}
+td .fail{background:#491e28}
+td .skipcheck{background:#23272b}
+td button:is(:hover,[aria-pressed=true]){box-shadow:inset 0 0 0 2px currentColor}
+td button:focus-visible{outline-offset:0}
+button:disabled{opacity:.45;cursor:wait}
+.help{margin-top:9px}
+section{margin-top:43px}
+#evidence{padding:26px;background:#101315;border-left:3px solid currentColor;overflow-wrap:anywhere}
+#evidence h2{font-size:1.45rem}
+#history{padding:0;margin:20px 0 0;list-style:none}
+#history li{padding:16px 0;border-top:1px solid var(--line);gap:10px}
+#history time{color:var(--muted)}
+@media(max-width:775px){header{margin-bottom:38px!important}.masthead .actions{margin:0 0 12px}.summary{gap:6px}.key{font-size:.86rem;gap:11px}table{min-width:997px}tr th:first-child{width:138px}tbody th a{font-size:.91rem}td button{height:56px}#evidence{padding:16px}.help{font-size:.95rem}}
+
+
+/* Match the paper stage, with higher contrast for the inspection tools. */
+:root{--logo:0;--bg:#f2f2ef;--fg:#101112;--acc:#101112;--ink:#fff;--line:#1b1e2230;--muted:#43484c;--tint:#ffffff6b;color-scheme:light}
+.masthead h1{font:400 clamp(3.2rem,6.5vw,7.8rem)/1.06 DM,Arial,sans-serif;letter-spacing:-.055em}
+header>a:last-child{padding:0 20px;border-radius:30px;border:1px solid var(--line)}
+.notice strong,.warn{color:#884009}.pass{color:#165527}.fail{color:#a21b3e}.skipcheck{color:#45484c}
+td .pass{background:#d6ef9e}td .warn{background:#ffda8d}td .fail{background:#ffbec6}td .skipcheck{background:#d6d9df}
+#evidence{background:white}
+@media (prefers-reduced-motion:no-preference){
+ .masthead,tbody tr{animation:arrive .5s ease-out backwards}
+ tbody tr:nth-child(even){animation-delay:.075s}
+ td button{transition:transform .17s,box-shadow .17s}td button:hover{transform:translateY(-3px)}
+}
+
+:root{--bg:#f8f7f3;--muted:#404952}
+.masthead h1 em{font-family:inherit;letter-spacing:inherit;font-weight:400;font-style:normal;color:#18615e}
+td .pass{background:#b9eddf;color:#125350}
+td button{border-radius:9px}
+#history li time{font-variant-numeric:tabular-nums}
+@media(max-width:490px){header .brand{width:min(48vw,178px)}header>a:last-child{font-size:.95rem;padding-inline:14px}.masthead .actions{margin:0 0 12px}.masthead h1{font-size:clamp(2.4rem,11.6vw,3.5rem)}}

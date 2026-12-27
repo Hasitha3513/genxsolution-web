@@ -1,0 +1,27 @@
+.prologue,.ion-model{display:none}
+.sculpture canvas{display:block;position:absolute;inset:0;width:100%;height:100%}
+.sculpture{padding:0;border:0;cursor:grab;touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;overflow:hidden;position:relative;width:100%;border-radius:0}
+.sculpture:active{cursor:grabbing}
+.sculpture:focus-visible{outline:1px solid #cfff5280;outline-offset:-5px}
+[data-mode=ion].motion-ready .ion-model{display:block;height:clamp(245px,21vw,390px);margin:16px auto 0;mask-image:radial-gradient(ellipse 70% 68%,black 65%,transparent)}
+[data-mode=ion].motion-ready #services .listing{align-self:center}
+[data-mode=ion].motion-ready #about .about-text{align-self:center}
+[data-mode=ion].motion-ready #aboutModel{height:clamp(166px,14.5vw,270px);margin-top:26px}
+[data-mode=ion].motion-ready #about{background:radial-gradient(ellipse at 16% 75%,#a9ff2309,transparent 52%),var(--paper)}
+[data-mode=ion].motion-ready .steps article{position:relative}
+[data-mode=ion].motion-ready .steps article:before{content:'';position:absolute;inset:-1px 0 auto;height:1px;background:linear-gradient(to right,var(--acc),#ccfa3c20);transform-origin:left;transform:scaleX(1);transition:transform .96s var(--delay,0s) ease}
+[data-mode=ion].motion-ready .steps.pending article:before{transform:scaleX(0)}
+.steps article:nth-child(2){--delay:.16s}.steps article:nth-child(3){--delay:.32s}.steps article:nth-child(4){--delay:.48s}
+[data-mode=ion].motion-ready .steps article .ic{transition:transform .6s var(--delay,0s) ease}
+[data-mode=ion].motion-ready .steps.pending article .ic{transform:translateY(24px) rotate(-20deg)}
+[data-mode=ion].motion-ready .steps article:hover .ic{transform:translateY(-4px);filter:drop-shadow(0 0 9px #cdff4877)}
+[data-mode=ion].motion-ready .listing summary:hover{color:var(--acc)}
+html.still .restart{display:none}
+@media(max-width:740px){
+ [data-mode=ion].motion-ready .ion-model{height:225px;margin-top:14px}
+ [data-mode=ion].motion-ready #aboutModel{height:163px}
+ [data-mode=ion].motion-ready #about .duo,[data-mode=ion].motion-ready #services{gap:20px}
+}
+@media(max-height:485px) and (orientation:landscape){
+ [data-mode=ion].motion-ready .top{height:56px}
+}
