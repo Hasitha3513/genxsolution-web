@@ -15,8 +15,17 @@
 .gx-filters button,.gx-btn.gx-alt{color:var(--fg);background:transparent;border:1px solid var(--line);min-height:42px;font-size:.92rem;padding:9px 17px;gap:8px}
 .gx-filters button:hover,.gx-alt:hover{background:#8882}
 .gx-company .gx-filters button[aria-pressed=true]{background:#171719;color:white;border-color:#171719}
-.gx-split,.gx-section{padding-block:clamp(60px,6.8vw,118px)}
-.gx-split{display:grid;grid-template-columns:.88fr 1.12fr;gap:8vw;align-items:stretch}
+.gx-stack-layout,.gx-section{padding-block:clamp(60px,6.8vw,118px)}
+.gx-stack-layout{display:grid;grid-template-columns:.88fr 1.12fr;gap:8vw;align-items:stretch}
+/* The homepage stack shares layout with other light sections, but has its own palette. */
+#technologies{
+ --fg:#102e34;--acc:#066555;--line:#154d482b;
+ background:linear-gradient(115deg,#f4fcf9 0%,#e1f6f1 58%,#d7edf6 100%)
+}
+#technologies .gx-switch button{color:#38535b}
+#technologies .gx-switch button[aria-pressed=true]{color:var(--acc);border-bottom-color:#219e87}
+#technologies .gx-btn{background:#103e42}
+#technologies .gx-btn:hover{background:var(--acc)}
 #technologies h2,.gx-tips h2{margin:17px 0 32px}
 .gx-switch{margin-bottom:32px}
 .gx-switch button{display:flex;align-items:center;text-align:left;justify-content:start;width:100%;font-size:clamp(1rem,1.42vw,1.45rem);letter-spacing:-.022em;padding:17px 0;border-bottom:1px solid var(--line);gap:17px;color:#525255}
@@ -87,7 +96,7 @@
 .gx-form .gx-muted{margin:0}
 .gx-company button:disabled{cursor:wait;opacity:.65}
 @media(max-width:960px){
- .gx-split{gap:5vw;grid-template-columns:1fr 1fr}
+ .gx-stack-layout{gap:5vw;grid-template-columns:1fr 1fr}
  .gx-switch button{padding:16px 0;gap:11px}
  .gx-empty{grid-template-columns:auto 1fr}
  .gx-empty a{grid-column:2;justify-self:start}
@@ -97,7 +106,7 @@
  .gx-tips>div:not(.eyebrow){grid-template-columns:1fr;gap:28px}
 }
 @media(max-width:700px){
- .gx-split{grid-template-columns:1fr;gap:28px}
+ .gx-stack-layout{grid-template-columns:1fr;gap:28px}
  .gx-switch{margin-bottom:23px}
  .gx-exhibit{min-height:clamp(355px,97vw,475px);display:grid;border-radius:19px}
  .gx-exhibit .gx-pane{position:relative;grid-area:1/1;height:auto;min-height:100%;inset:auto;padding:24px}
@@ -108,7 +117,7 @@
  .gx-company h1{font-size:clamp(3.25rem,12vw,5rem)}
  .gx-company h2,#technologies h2{font-size:clamp(2.1rem,8.25vw,3.45rem)}
  .gx-between{margin-bottom:28px}
- .gx-section,.gx-split{padding-block:48px}
+ .gx-section,.gx-stack-layout{padding-block:48px}
  .gx-empty{grid-template-columns:1fr;gap:17px}
  .gx-empty a{grid-column:1}
  .gx-empty>.ic{width:50px;height:50px;padding:12px}
@@ -171,7 +180,7 @@
  #categories article{grid-template-columns:1fr 1.85fr .66fr}
  #matches{font-size:.875rem}
  .gx-finder{gap:8px}
- #technologies .gx-split{gap:4vw}
+ #technologies .gx-stack-layout{gap:4vw}
 }
 @media(max-width:1100px){
  #matches{margin:8px 0 0;width:100%}

@@ -1,5 +1,6 @@
 import React from 'react'
 export const paths = {
+  lock: 'M7 10V7a5 5 0 0 1 10 0v3M6 10h12a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2ZM12 14v3',
   sensor:
     'M7 4h10q3 0 3 3v10q0 3-3 3H7q-3 0-3-3V7q0-3 3-3ZM8 2v2m8-2v2M8 20v2m8-2v2M2 8h2m-2 8h2M20 8h2m-2 8h2M7 10q5-5 10 0m-8 3q3-3 6 0m-3 3h.1',
   game: 'M8 5h8c3 0 4 2 5 6l1 6c.5 3-2 4-4 2l-3-4H9l-3 4c-2 2-4.5 1-4-2l1-6c1-4 2-6 5-6ZM6 10h4m-2-2v4m7-1h.2m2-2h.2',

@@ -25,7 +25,7 @@ export default function Stack() {
   }
   return (
     <section id="technologies" className="gx-light">
-      <div className="wrap gx-split">
+      <div className="wrap gx-stack-layout">
         <div>
           <Flag>Technologies</Flag>
           <h2>Our tech stack.</h2>

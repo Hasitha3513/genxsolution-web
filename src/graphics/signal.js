@@ -60,6 +60,13 @@ export function initSignal(scope) {
   })
   const process = $('#process')
   if (process) {
+    // The intro adds scroll space after hydration, below the initial fragment position.
+    const anchor = location.hash
+    if (anchor === '#process' || anchor === '#technologies') {
+      scope.requestAnimationFrame(() => {
+        if (location.hash === anchor) $(anchor)?.scrollIntoView({ block: 'start', behavior: 'instant' })
+      })
+    }
     const move = () => {
       const r = process.getBoundingClientRect()
       if (r.bottom < 0 || r.top > innerHeight) return
