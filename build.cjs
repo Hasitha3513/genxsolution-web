@@ -3,6 +3,7 @@ const fs=require('node:fs'),path=require('node:path'),catalog=require('./tools/c
 const lab=require('./tools/labs.cjs');
 const order=[9,3,6,1,7,8,0,2,4,5];
 const featured=order.map(i=>catalog[i]);
+const company=require('./tools/company.cjs');
 const home=fs.readFileSync('tools/home.html','utf8').replace('<!-- service options -->',featured.map(d=>'<option>'+esc(d.type)+'</option>').join(''));
 const origin='https://genx-solutions-motion-lab.black-grass-2345.chatgpt.site';
 function esc(s){return s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;')}
@@ -17,19 +18,20 @@ for(const project of require('./tools/projects.cjs').concepts){
  const key=project[0],[label,,,,hint]=flows[key];
  pages.push({project,label,path:'/projects/'+key+'/',title:label+' Demo | GenX Solutions',desc:hint+' Explore this interactive '+project[5].toLowerCase()+' demo by GenX Solutions.'})
 }
+pages.push(...company.pages);
 function write(location,content){
  const file=path.join('dist',location,location.endsWith('/')?'index.html':'');
  fs.mkdirSync(path.dirname(file),{recursive:true});
  fs.writeFileSync(file,content.trim()+'\n')
 }
 function metadata(page){
- const {path:url,title,desc,service:d}=page,canonical=origin+url,cover=origin+(page.project?'/assets/projects/'+page.project[0]+'.webp':d?media(d)+'.webp':url==='/'?'/assets/stories/technology.webp':media(catalog[0])+'.webp');
+ const {path:url,title,desc,service:d}=page,canonical=origin+url,cover=origin+(page.cover?page.cover:page.project?'/assets/projects/'+page.project[0]+'.webp':d?media(d)+'.webp':url==='/'?'/assets/stories/technology.webp':media(catalog[0])+'.webp');
  const org={'@type':'Organization','@id':origin+'/#company',name:'GenX Solutions (Pvt) Ltd.',url:origin+'/',logo:origin+'/assets/genx.png',knowsAbout:catalog.map(d=>d.title)};
  const site={'@type':'WebSite','@id':origin+'/#site',name:'GenX Solutions',url:origin+'/',publisher:{'@id':org['@id']}};
- const info={'@type':page===pages[1]?'CollectionPage':'WebPage','@id':canonical+'#page',name:title,url:canonical,description:desc,inLanguage:'en',isPartOf:{'@id':site['@id']}};
+ const info={'@type':page.company||page===pages[1]?'CollectionPage':'WebPage','@id':canonical+'#page',name:title,url:canonical,description:desc,inLanguage:'en',isPartOf:{'@id':site['@id']}};
  const graph=[org,site,info];
  if(url!=='/'){
-  const trail=page.project?[pages[0],page]:d?[pages[0],pages[1],page]:pages.slice(0,2);
+  const trail=page.company||page.project?[pages[0],page]:d?[pages[0],pages[1],page]:pages.slice(0,2);
   graph.push({'@type':'BreadcrumbList','@id':canonical+'#breadcrumb',itemListElement:trail.map((entry,i)=>({'@type':'ListItem',position:i+1,name:entry.label,item:origin+entry.path}))});
   info.breadcrumb={'@id':canonical+'#breadcrumb'};
  }
@@ -41,7 +43,7 @@ function metadata(page){
  }else if(page.project){
   info.video={'@id':canonical+'#tour'};
   graph.push({'@type':'VideoObject','@id':canonical+'#tour',name:page.label+' walkthrough',description:desc,thumbnailUrl:cover,uploadDate:'2026-12-27T14:30:00+05:30',duration:'PT8S',contentUrl:origin+'/media/projects/'+page.project[0]+'.mp4',about:{'@id':info['@id']}});
- }else if(url!=='/'){
+ }else if(url==='/services/'){
   info.mainEntity={'@type':'ItemList',itemListElement:catalog.map((o,i)=>({'@type':'ListItem',position:i+1,name:o.name,url:origin+route(o)}))};
  }
  return `<title>${esc(title)}</title>
@@ -97,8 +99,38 @@ ${scenes.drawer}
 <main id="main">
 ${html}
 </main>
-<footer><div class="wrap foot">${brand}<a href="/services/">All services</a><a href="#top">Back to top</a></div></footer>
+<footer><div class="wrap foot">${brand}<a href="/services/">All services</a><a href="/careers/">Careers</a><a href="/technologies/">Technologies</a><a href="#top">Back to top</a></div></footer>
 ${d?brief.replace('<option>'+esc(d.type)+'</option>','<option selected>'+esc(d.type)+'</option>'):brief}
+</body></html>`;
+}
+function companyPage(p){
+ let top=header.replace(' class="current" aria-current="true"','');
+ if(p.company!=='technologies')top=top.replace('href="/careers/"','href="/careers/" class="current" aria-current="page"');
+ return `<!doctype html>
+<html lang="en" data-mode="ion">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0b0d">
+${metadata(p)}
+<link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+<link rel="preload" as="font" href="/assets/type/sans.woff" crossorigin>
+<link rel="stylesheet" href="/main.css">
+<link rel="stylesheet" href="/cinema.css">
+<link rel="stylesheet" href="/signal.css">
+<link rel="stylesheet" href="/technology.css">
+<link rel="stylesheet" href="/company.css">
+<script src="/shared.js" defer></script>
+<script src="/company.js" defer></script>
+${p.company==='technologies'?'':'<script src="/careers.js" defer></script>'}
+</head>
+<body id="top" class="gx-company gx-${p.company}-page">
+<a class="skip" href="#main">Skip to content</a>
+${top}
+${scenes.drawer}
+<main id="main">${company.content(p)}</main>
+<footer><div class="wrap foot">${brand}<a href="/services/">Services</a><a href="/careers/">Careers</a><a href="/technologies/">Technologies</a><a href="#top">Back to top</a></div></footer>
+${brief}
 </body></html>`;
 }
 function player(d){
@@ -221,8 +253,8 @@ ${scenes.next(d)}
 ${cta('Tell us about your project.')}`
 }
 const detailLinks=featured.map((d,i)=>`<details data-shape="${order[i]}"${i===0?' open':''}><summary><i data-i="${d.icon}"></i>${esc(d.name)}</summary><p>${esc(d.lead)}<a class="detail-link" href="${route(d)}">Explore ${esc(d.name)}</a></p></details>`).join('\n      ');
-write('/',home.replace('<!-- landscape -->',scenes.hero).replace('<!-- projects -->',require('./tools/projects.cjs').gallery).replace('<!-- service network -->',scenes.network(true)).replace('<!-- site menu -->',scenes.drawer).replace('<!-- metadata -->',metadata(pages[0])).replace('<!-- home services -->',detailLinks));
-for(const page of pages.slice(1))write(page.path,page.project?require("./tools/workspaces.cjs")(page,metadata(page)):shell(page,page.service?service(page.service):directory()));
+write('/',home.replace('<!-- stack -->',company.stack).replace('<!-- landscape -->',scenes.hero).replace('<!-- projects -->',require('./tools/projects.cjs').gallery).replace('<!-- service network -->',scenes.network(true)).replace('<!-- site menu -->',scenes.drawer).replace('<!-- metadata -->',metadata(pages[0])).replace('<!-- home services -->',detailLinks));
+for(const page of pages.slice(1))write(page.path,page.company?companyPage(page):page.project?require("./tools/workspaces.cjs")(page,metadata(page)):shell(page,page.service?service(page.service):directory()));
 write('/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${pages.map(p=>`  <url><loc>${origin+p.path}</loc></url>`).join('\n')}

@@ -140,6 +140,16 @@
       "path": "/projects/clinic/",
       "label": "Clinic reception",
       "kind": "WebPage"
+    },
+    {
+      "path": "/careers/",
+      "label": "Careers",
+      "kind": "CollectionPage"
+    },
+    {
+      "path": "/technologies/",
+      "label": "Technologies",
+      "kind": "CollectionPage"
     }
   ]
 }

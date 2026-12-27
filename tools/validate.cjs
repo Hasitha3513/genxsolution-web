@@ -4,12 +4,14 @@ const fs=require('node:fs'),assert=require('node:assert/strict'),{execFileSync}=
 const {origin,pages}=JSON.parse(fs.readFileSync('dist/routes.json','utf8'));
 const read=p=>fs.readFileSync('dist'+p+(p.endsWith('/')?'index.html':''),'utf8');
 const map=read('/sitemap.xml'),sources=new Map(pages.map(({path})=>[path,read(path)]));
+assert(!fs.existsSync('dist/careers/admin')&&!map.includes('/careers/admin/'));
+assert(!read('/careers/').includes('Hiring login'));
 const homeLink=path=>sources.get('/').includes('href="'+path+'"');
 const titles=new Set(),descriptions=new Set(),videos=new Set(),links=new Map();
 assert.equal((map.match(/<loc>/g)||[]).length,pages.length);
 assert(!map.includes('/seo-heatmap/'));assert(read('/seo-heatmap/').includes('noindex'));
 assert(read('/robots.txt').includes(origin+'/sitemap.xml'));
-assert.equal(pages.length,require('./catalog.cjs').length+2+16);
+assert.equal(pages.length,require('./catalog.cjs').length+4+16);
 for(const {path,kind} of pages){
  const body=sources.get(path);
  assert.equal((body.match(/<h1\b/g)||[]).length,1,path);
@@ -48,6 +50,28 @@ for(const {path,kind} of pages){
  }
 }
 const home=sources.get('/');
+const areas=require('./technologies.cjs'),marks=require('./technology-marks.json');
+const tech=sources.get('/technologies/'),tools=areas.flatMap(a=>a.tools),files=new Map();
+assert.equal(new Set(tools).size,tools.length,'Duplicate technology');
+assert.equal(Object.keys(marks).length,tools.length,'Missing or unused marks');
+for(const name of tools){
+ const {group,id}=marks[name],file='/assets/marks/'+group+'.svg';
+ if(!files.has(file)){
+  const svg=read(file);
+  assert(!/<script|<foreignObject|<image|<iframe|(?:xlink:)?href="[^#]|url\([^#]|javascript:/i.test(svg),file);
+  const ids=[...svg.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
+  const known=new Set(ids);
+  assert.equal(ids.length,known.size,'Duplicate fragment '+file);
+  for(const ref of svg.matchAll(/(?:href="#|url\(#)([^")]+)/g))assert(known.has(ref[1]),ref[1]);
+  files.set(file,svg);
+ }
+ assert(files.get(file).includes('<symbol id="'+id+'"'),name);
+ assert(tech.includes('id="'+id+'"')&&tech.includes('href="'+file+'#'+id+'"'),name);
+}
+for(const name of ['AWS','Claude','Gemini','DeepSeek','GitHub Copilot','Microsoft Copilot']){
+ assert(home.includes('featured.svg#'+marks[name].id+'"'),name);
+}
+console.log(areas.length+' technology areas, '+tools.length+' brand marks and '+files.size+' SVG files verified.');
 const catalog=require('./catalog.cjs'),alloy=require('../dist/alloy.js');
 assert.equal(catalog.length+1,alloy.views.length);
 assert.equal((home.match(/data-shot="/g)||[]).length,10);

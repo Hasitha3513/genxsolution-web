@@ -1,0 +1,2602 @@
+{
+  "Java": {
+    "group": "featured",
+    "id": "mark-java",
+    "source": "l:java"
+  },
+  "Python": {
+    "group": "featured",
+    "id": "mark-python",
+    "source": "l:python"
+  },
+  "TypeScript": {
+    "group": "featured",
+    "id": "mark-typescript",
+    "source": "l:typescript-icon"
+  },
+  "JavaScript": {
+    "group": "featured",
+    "id": "mark-javascript",
+    "source": "l:javascript"
+  },
+  "C#": {
+    "group": "featured",
+    "id": "mark-csharp",
+    "source": "l:c-sharp"
+  },
+  "C++": {
+    "group": "featured",
+    "id": "mark-cplusplus",
+    "source": "l:c-plusplus"
+  },
+  "C": {
+    "group": "development",
+    "id": "mark-c",
+    "source": "l:c"
+  },
+  "Go": {
+    "group": "development",
+    "id": "mark-go",
+    "source": "d:go"
+  },
+  "Rust": {
+    "group": "development",
+    "id": "mark-rust",
+    "source": "l:rust"
+  },
+  "PHP": {
+    "group": "development",
+    "id": "mark-php",
+    "source": "d:php"
+  },
+  "Kotlin": {
+    "group": "development",
+    "id": "mark-kotlin",
+    "source": "l:kotlin-icon"
+  },
+  "Swift": {
+    "group": "development",
+    "id": "mark-swift",
+    "source": "l:swift"
+  },
+  "Dart": {
+    "group": "development",
+    "id": "mark-dart",
+    "source": "l:dart"
+  },
+  "Ruby": {
+    "group": "development",
+    "id": "mark-ruby",
+    "source": "l:ruby"
+  },
+  "Scala": {
+    "group": "development",
+    "id": "mark-scala",
+    "source": "l:scala"
+  },
+  "R": {
+    "group": "development",
+    "id": "mark-r",
+    "source": "d:r"
+  },
+  "Julia": {
+    "group": "development",
+    "id": "mark-julia",
+    "source": "l:julia"
+  },
+  "Elixir": {
+    "group": "development",
+    "id": "mark-elixir",
+    "source": "l:elixir-icon"
+  },
+  "Haskell": {
+    "group": "development",
+    "id": "mark-haskell",
+    "source": "l:haskell-icon"
+  },
+  "Lua": {
+    "group": "development",
+    "id": "mark-lua",
+    "source": "l:lua"
+  },
+  "Perl": {
+    "group": "development",
+    "id": "mark-perl",
+    "source": "l:perl"
+  },
+  "Bash": {
+    "group": "development",
+    "id": "mark-bash",
+    "source": "l:bash-icon"
+  },
+  "PowerShell": {
+    "group": "development",
+    "id": "mark-powershell",
+    "source": "d:powershell"
+  },
+  "Clojure": {
+    "group": "development",
+    "id": "mark-clojure",
+    "source": "l:clojure"
+  },
+  "Erlang": {
+    "group": "development",
+    "id": "mark-erlang",
+    "source": "l:erlang"
+  },
+  "F#": {
+    "group": "development",
+    "id": "mark-fsharp",
+    "source": "l:fsharp"
+  },
+  "Objective-C": {
+    "group": "development",
+    "id": "mark-objectivec",
+    "source": "p:objectivec"
+  },
+  "Zig": {
+    "group": "development",
+    "id": "mark-zig",
+    "source": "d:zig"
+  },
+  "Fortran": {
+    "group": "development",
+    "id": "mark-fortran",
+    "source": "l:fortran"
+  },
+  "Groovy": {
+    "group": "development",
+    "id": "mark-groovy",
+    "source": "d:groovy"
+  },
+  "Solidity": {
+    "group": "development",
+    "id": "mark-solidity",
+    "source": "l:solidity"
+  },
+  "MATLAB": {
+    "group": "development",
+    "id": "mark-matlab",
+    "source": "d:matlab"
+  },
+  "COBOL": {
+    "group": "development",
+    "id": "mark-cobol",
+    "source": "d:cobol"
+  },
+  "Ada": {
+    "group": "development",
+    "id": "mark-ada",
+    "source": "s:ada"
+  },
+  "Delphi": {
+    "group": "development",
+    "id": "mark-delphi",
+    "source": "d:delphi"
+  },
+  "Elm": {
+    "group": "development",
+    "id": "mark-elm",
+    "source": "l:elm"
+  },
+  "Visual Basic": {
+    "group": "development",
+    "id": "mark-visualbasic",
+    "source": "d:visualbasic"
+  },
+  "Crystal": {
+    "group": "development",
+    "id": "mark-crystal",
+    "source": "l:crystal"
+  },
+  "Nim": {
+    "group": "development",
+    "id": "mark-nim",
+    "source": "d:nim"
+  },
+  "OCaml": {
+    "group": "development",
+    "id": "mark-ocaml",
+    "source": "d:ocaml"
+  },
+  "Racket": {
+    "group": "development",
+    "id": "mark-racket",
+    "source": "d:racket"
+  },
+  "Prolog": {
+    "group": "development",
+    "id": "mark-prolog",
+    "source": "d:prolog"
+  },
+  "AssemblyScript": {
+    "group": "development",
+    "id": "mark-assemblyscript",
+    "source": "s:assemblyscript"
+  },
+  "PL/SQL": {
+    "group": "development",
+    "id": "mark-plsql",
+    "source": "d:plsql"
+  },
+  "ChatGPT": {
+    "group": "featured",
+    "id": "mark-chatgpt",
+    "source": "a:openai"
+  },
+  "Claude": {
+    "group": "featured",
+    "id": "mark-claude",
+    "source": "a:claude-color"
+  },
+  "Gemini": {
+    "group": "featured",
+    "id": "mark-gemini",
+    "source": "a:gemini-color"
+  },
+  "DeepSeek": {
+    "group": "featured",
+    "id": "mark-deepseek",
+    "source": "a:deepseek-color"
+  },
+  "Microsoft Copilot": {
+    "group": "featured",
+    "id": "mark-microsoftcopilot",
+    "source": "a:copilot-color"
+  },
+  "GitHub Copilot": {
+    "group": "featured",
+    "id": "mark-githubcopilot",
+    "source": "a:githubcopilot"
+  },
+  "OpenAI API": {
+    "group": "aidata",
+    "id": "mark-openaiapi",
+    "source": "l:openai-icon"
+  },
+  "Anthropic": {
+    "group": "aidata",
+    "id": "mark-anthropic",
+    "source": "l:anthropic-icon"
+  },
+  "Perplexity": {
+    "group": "aidata",
+    "id": "mark-perplexity",
+    "source": "l:perplexity-icon"
+  },
+  "Grok": {
+    "group": "aidata",
+    "id": "mark-grok",
+    "source": "l:grok-icon"
+  },
+  "Meta AI": {
+    "group": "aidata",
+    "id": "mark-metaai",
+    "source": "a:metaai-color"
+  },
+  "Mistral AI": {
+    "group": "aidata",
+    "id": "mark-mistralai",
+    "source": "l:mistral-ai-icon"
+  },
+  "Qwen": {
+    "group": "aidata",
+    "id": "mark-qwen",
+    "source": "l:qwen-icon"
+  },
+  "Kimi": {
+    "group": "aidata",
+    "id": "mark-kimi",
+    "source": "a:kimi-color"
+  },
+  "Hugging Face": {
+    "group": "aidata",
+    "id": "mark-huggingface",
+    "source": "a:huggingface-color"
+  },
+  "NotebookLM": {
+    "group": "aidata",
+    "id": "mark-notebooklm",
+    "source": "l:notebook-lm"
+  },
+  "Google AI Studio": {
+    "group": "aidata",
+    "id": "mark-googleaistudio",
+    "source": "l:google-aistudio"
+  },
+  "Ollama": {
+    "group": "aidata",
+    "id": "mark-ollama",
+    "source": "l:ollama"
+  },
+  "AWS": {
+    "group": "featured",
+    "id": "mark-aws",
+    "source": "l:aws"
+  },
+  "Microsoft Azure": {
+    "group": "featured",
+    "id": "mark-microsoftazure",
+    "source": "l:microsoft-azure"
+  },
+  "Google Cloud": {
+    "group": "featured",
+    "id": "mark-googlecloud",
+    "source": "l:google-cloud"
+  },
+  "Cloudflare": {
+    "group": "featured",
+    "id": "mark-cloudflare",
+    "source": "l:cloudflare-icon"
+  },
+  "Vercel": {
+    "group": "featured",
+    "id": "mark-vercel",
+    "source": "l:vercel-icon"
+  },
+  "DigitalOcean": {
+    "group": "featured",
+    "id": "mark-digitalocean",
+    "source": "l:digital-ocean-icon"
+  },
+  "Cloud Run": {
+    "group": "cloudsecurity",
+    "id": "mark-cloudrun",
+    "source": "d:cloudrun"
+  },
+  "Firebase": {
+    "group": "cloudsecurity",
+    "id": "mark-firebase",
+    "source": "l:firebase-icon"
+  },
+  "Netlify": {
+    "group": "cloudsecurity",
+    "id": "mark-netlify",
+    "source": "l:netlify-icon"
+  },
+  "Heroku": {
+    "group": "cloudsecurity",
+    "id": "mark-heroku",
+    "source": "l:heroku-icon"
+  },
+  "Oracle Cloud": {
+    "group": "cloudsecurity",
+    "id": "mark-oraclecloud",
+    "source": "d:oracle"
+  },
+  "IBM Cloud": {
+    "group": "cloudsecurity",
+    "id": "mark-ibmcloud",
+    "source": "l:ibm"
+  },
+  "Railway": {
+    "group": "cloudsecurity",
+    "id": "mark-railway",
+    "source": "l:railway"
+  },
+  "Render": {
+    "group": "cloudsecurity",
+    "id": "mark-render",
+    "source": "d:render"
+  },
+  "Fly.io": {
+    "group": "cloudsecurity",
+    "id": "mark-flyio",
+    "source": "l:fly-icon"
+  },
+  "Cloudflare Workers": {
+    "group": "cloudsecurity",
+    "id": "mark-cloudflareworkers",
+    "source": "l:cloudflare-workers-icon"
+  },
+  "OpenStack": {
+    "group": "cloudsecurity",
+    "id": "mark-openstack",
+    "source": "l:openstack-icon"
+  },
+  "Supabase": {
+    "group": "cloudsecurity",
+    "id": "mark-supabase",
+    "source": "l:supabase-icon"
+  },
+  "Amazon EC2": {
+    "group": "cloudsecurity",
+    "id": "mark-amazonec2",
+    "source": "l:aws-ec2"
+  },
+  "Amazon S3": {
+    "group": "cloudsecurity",
+    "id": "mark-amazons3",
+    "source": "l:aws-s3"
+  },
+  "AWS Lambda": {
+    "group": "cloudsecurity",
+    "id": "mark-awslambda",
+    "source": "l:aws-lambda"
+  },
+  "Amazon RDS": {
+    "group": "cloudsecurity",
+    "id": "mark-amazonrds",
+    "source": "l:aws-rds"
+  },
+  "Amazon CloudFront": {
+    "group": "cloudsecurity",
+    "id": "mark-amazoncloudfront",
+    "source": "l:aws-cloudfront"
+  },
+  "Amazon DynamoDB": {
+    "group": "cloudsecurity",
+    "id": "mark-amazondynamodb",
+    "source": "l:aws-dynamodb"
+  },
+  "Amazon Bedrock": {
+    "group": "cloudsecurity",
+    "id": "mark-amazonbedrock",
+    "source": "l:aws-bedrock"
+  },
+  "Amazon EKS": {
+    "group": "cloudsecurity",
+    "id": "mark-amazoneks",
+    "source": "l:aws-eks"
+  },
+  "Amazon ECS": {
+    "group": "cloudsecurity",
+    "id": "mark-amazonecs",
+    "source": "l:aws-ecs"
+  },
+  "AWS Fargate": {
+    "group": "cloudsecurity",
+    "id": "mark-awsfargate",
+    "source": "l:aws-fargate"
+  },
+  "Amazon Aurora": {
+    "group": "cloudsecurity",
+    "id": "mark-amazonaurora",
+    "source": "l:aws-aurora"
+  },
+  "Amazon API Gateway": {
+    "group": "cloudsecurity",
+    "id": "mark-amazonapigateway",
+    "source": "l:aws-api-gateway"
+  },
+  "Amazon Route 53": {
+    "group": "cloudsecurity",
+    "id": "mark-amazonroute53",
+    "source": "l:aws-route53"
+  },
+  "Amazon Cognito": {
+    "group": "cloudsecurity",
+    "id": "mark-amazoncognito",
+    "source": "l:aws-cognito"
+  },
+  "AWS IAM": {
+    "group": "cloudsecurity",
+    "id": "mark-awsiam",
+    "source": "l:aws-iam"
+  },
+  "Amazon CloudWatch": {
+    "group": "cloudsecurity",
+    "id": "mark-amazoncloudwatch",
+    "source": "l:aws-cloudwatch"
+  },
+  "Amazon VPC": {
+    "group": "cloudsecurity",
+    "id": "mark-amazonvpc",
+    "source": "l:aws-vpc"
+  },
+  "Amazon SQS": {
+    "group": "cloudsecurity",
+    "id": "mark-amazonsqs",
+    "source": "l:aws-sqs"
+  },
+  "Amazon SNS": {
+    "group": "cloudsecurity",
+    "id": "mark-amazonsns",
+    "source": "l:aws-sns"
+  },
+  "Amazon SES": {
+    "group": "cloudsecurity",
+    "id": "mark-amazonses",
+    "source": "l:aws-ses"
+  },
+  "AWS Step Functions": {
+    "group": "cloudsecurity",
+    "id": "mark-awsstepfunctions",
+    "source": "l:aws-step-functions"
+  },
+  "AWS CloudFormation": {
+    "group": "cloudsecurity",
+    "id": "mark-awscloudformation",
+    "source": "l:aws-cloudformation"
+  },
+  "AWS CloudTrail": {
+    "group": "cloudsecurity",
+    "id": "mark-awscloudtrail",
+    "source": "l:aws-cloudtrail"
+  },
+  "AWS KMS": {
+    "group": "cloudsecurity",
+    "id": "mark-awskms",
+    "source": "l:aws-kms"
+  },
+  "AWS WAF": {
+    "group": "cloudsecurity",
+    "id": "mark-awswaf",
+    "source": "l:aws-waf"
+  },
+  "AWS Secrets Manager": {
+    "group": "cloudsecurity",
+    "id": "mark-awssecretsmanager",
+    "source": "l:aws-secrets-manager"
+  },
+  "AWS Glue": {
+    "group": "cloudsecurity",
+    "id": "mark-awsglue",
+    "source": "l:aws-glue"
+  },
+  "Amazon Redshift": {
+    "group": "cloudsecurity",
+    "id": "mark-amazonredshift",
+    "source": "l:aws-redshift"
+  },
+  "Amazon Athena": {
+    "group": "cloudsecurity",
+    "id": "mark-amazonathena",
+    "source": "l:aws-athena"
+  },
+  "Amazon Kinesis": {
+    "group": "cloudsecurity",
+    "id": "mark-amazonkinesis",
+    "source": "l:aws-kinesis"
+  },
+  "AWS Amplify": {
+    "group": "cloudsecurity",
+    "id": "mark-awsamplify",
+    "source": "l:aws-amplify"
+  },
+  "AWS CodePipeline": {
+    "group": "cloudsecurity",
+    "id": "mark-awscodepipeline",
+    "source": "l:aws-codepipeline"
+  },
+  "Amazon EventBridge": {
+    "group": "cloudsecurity",
+    "id": "mark-amazoneventbridge",
+    "source": "l:aws-eventbridge"
+  },
+  "Amazon ElastiCache": {
+    "group": "cloudsecurity",
+    "id": "mark-amazonelasticache",
+    "source": "l:aws-elasticache"
+  },
+  "Git": {
+    "group": "featured",
+    "id": "mark-git",
+    "source": "l:git-icon"
+  },
+  "GitHub": {
+    "group": "featured",
+    "id": "mark-github",
+    "source": "l:github-icon"
+  },
+  "VS Code": {
+    "group": "featured",
+    "id": "mark-vscode",
+    "source": "d:vscode"
+  },
+  "IntelliJ IDEA": {
+    "group": "featured",
+    "id": "mark-intellijidea",
+    "source": "l:intellij-idea"
+  },
+  "Postman": {
+    "group": "featured",
+    "id": "mark-postman",
+    "source": "l:postman-icon"
+  },
+  "Figma": {
+    "group": "featured",
+    "id": "mark-figma",
+    "source": "l:figma"
+  },
+  "GitLab": {
+    "group": "engineering",
+    "id": "mark-gitlab",
+    "source": "l:gitlab-icon"
+  },
+  "Bitbucket": {
+    "group": "engineering",
+    "id": "mark-bitbucket",
+    "source": "l:bitbucket"
+  },
+  "Visual Studio": {
+    "group": "engineering",
+    "id": "mark-visualstudio",
+    "source": "l:visual-studio"
+  },
+  "PyCharm": {
+    "group": "engineering",
+    "id": "mark-pycharm",
+    "source": "l:pycharm"
+  },
+  "WebStorm": {
+    "group": "engineering",
+    "id": "mark-webstorm",
+    "source": "l:webstorm"
+  },
+  "PhpStorm": {
+    "group": "engineering",
+    "id": "mark-phpstorm",
+    "source": "l:phpstorm"
+  },
+  "Rider": {
+    "group": "engineering",
+    "id": "mark-rider",
+    "source": "l:rider"
+  },
+  "GoLand": {
+    "group": "engineering",
+    "id": "mark-goland",
+    "source": "l:goland"
+  },
+  "Eclipse": {
+    "group": "engineering",
+    "id": "mark-eclipse",
+    "source": "l:eclipse-icon"
+  },
+  "NetBeans": {
+    "group": "engineering",
+    "id": "mark-netbeans",
+    "source": "l:netbeans"
+  },
+  "Sublime Text": {
+    "group": "engineering",
+    "id": "mark-sublimetext",
+    "source": "l:sublimetext-icon"
+  },
+  "Vim": {
+    "group": "engineering",
+    "id": "mark-vim",
+    "source": "l:vim"
+  },
+  "Neovim": {
+    "group": "engineering",
+    "id": "mark-neovim",
+    "source": "d:neovim"
+  },
+  "DBeaver": {
+    "group": "engineering",
+    "id": "mark-dbeaver",
+    "source": "d:dbeaver"
+  },
+  "DataGrip": {
+    "group": "engineering",
+    "id": "mark-datagrip",
+    "source": "l:datagrip"
+  },
+  "Insomnia": {
+    "group": "engineering",
+    "id": "mark-insomnia",
+    "source": "l:insomnia"
+  },
+  "Swagger": {
+    "group": "engineering",
+    "id": "mark-swagger",
+    "source": "l:swagger"
+  },
+  "Notepad++": {
+    "group": "engineering",
+    "id": "mark-notepadplusplus",
+    "source": "s:notepadplusplus"
+  },
+  "OAuth 2.0": {
+    "group": "featured",
+    "id": "mark-oauth20",
+    "source": "l:oauth"
+  },
+  "OpenID Connect": {
+    "group": "featured",
+    "id": "mark-openidconnect",
+    "source": "s:openid"
+  },
+  "Spring Security": {
+    "group": "featured",
+    "id": "mark-springsecurity",
+    "source": "s:springsecurity"
+  },
+  "OWASP ZAP": {
+    "group": "featured",
+    "id": "mark-owaspzap",
+    "source": "s:zap"
+  },
+  "Dependabot": {
+    "group": "featured",
+    "id": "mark-dependabot",
+    "source": "l:dependabot"
+  },
+  "Keycloak": {
+    "group": "featured",
+    "id": "mark-keycloak",
+    "source": "d:keycloak"
+  },
+  "Auth0": {
+    "group": "cloudsecurity",
+    "id": "mark-auth0",
+    "source": "l:auth0-icon"
+  },
+  "Okta": {
+    "group": "cloudsecurity",
+    "id": "mark-okta",
+    "source": "l:okta-icon"
+  },
+  "Vault": {
+    "group": "cloudsecurity",
+    "id": "mark-vault",
+    "source": "l:vault-icon"
+  },
+  "Snyk": {
+    "group": "cloudsecurity",
+    "id": "mark-snyk",
+    "source": "l:snyk"
+  },
+  "SonarQube": {
+    "group": "cloudsecurity",
+    "id": "mark-sonarqube",
+    "source": "d:sonarqube"
+  },
+  "Trivy": {
+    "group": "cloudsecurity",
+    "id": "mark-trivy",
+    "source": "s:trivy"
+  },
+  "Let’s Encrypt": {
+    "group": "cloudsecurity",
+    "id": "mark-letsencrypt",
+    "source": "l:letsencrypt"
+  },
+  "Clerk": {
+    "group": "cloudsecurity",
+    "id": "mark-clerk",
+    "source": "l:clerk-icon"
+  },
+  "Bitwarden": {
+    "group": "cloudsecurity",
+    "id": "mark-bitwarden",
+    "source": "s:bitwarden"
+  },
+  "1Password": {
+    "group": "cloudsecurity",
+    "id": "mark-1password",
+    "source": "s:1password"
+  },
+  "Wireshark": {
+    "group": "cloudsecurity",
+    "id": "mark-wireshark",
+    "source": "d:wireshark"
+  },
+  "Better Auth": {
+    "group": "cloudsecurity",
+    "id": "mark-betterauth",
+    "source": "s:betterauth"
+  },
+  "OpenZeppelin": {
+    "group": "cloudsecurity",
+    "id": "mark-openzeppelin",
+    "source": "l:open-zeppelin-icon"
+  },
+  "Codex": {
+    "group": "aidata",
+    "id": "mark-codex",
+    "source": "a:codex-color"
+  },
+  "Claude Code": {
+    "group": "aidata",
+    "id": "mark-claudecode",
+    "source": "l:claude-code"
+  },
+  "Cursor": {
+    "group": "aidata",
+    "id": "mark-cursor",
+    "source": "l:cursor-icon"
+  },
+  "Gemini CLI": {
+    "group": "aidata",
+    "id": "mark-geminicli",
+    "source": "a:geminicli-color"
+  },
+  "Windsurf": {
+    "group": "aidata",
+    "id": "mark-windsurf",
+    "source": "a:windsurf"
+  },
+  "Lovable": {
+    "group": "aidata",
+    "id": "mark-lovable",
+    "source": "l:lovable-icon"
+  },
+  "v0": {
+    "group": "aidata",
+    "id": "mark-v0",
+    "source": "a:v0"
+  },
+  "Replit": {
+    "group": "aidata",
+    "id": "mark-replit",
+    "source": "l:replit-icon"
+  },
+  "LangChain": {
+    "group": "aidata",
+    "id": "mark-langchain",
+    "source": "l:langchain-icon"
+  },
+  "LlamaIndex": {
+    "group": "aidata",
+    "id": "mark-llamaindex",
+    "source": "l:llama-index-icon"
+  },
+  "CrewAI": {
+    "group": "aidata",
+    "id": "mark-crewai",
+    "source": "a:crewai-color"
+  },
+  "Dify": {
+    "group": "aidata",
+    "id": "mark-dify",
+    "source": "a:dify-color"
+  },
+  "n8n": {
+    "group": "aidata",
+    "id": "mark-n8n",
+    "source": "l:n8n-icon"
+  },
+  "Zapier": {
+    "group": "aidata",
+    "id": "mark-zapier",
+    "source": "l:zapier-icon"
+  },
+  "Make": {
+    "group": "aidata",
+    "id": "mark-make",
+    "source": "a:make-color"
+  },
+  "OpenRouter": {
+    "group": "aidata",
+    "id": "mark-openrouter",
+    "source": "l:openrouter-icon"
+  },
+  "Groq": {
+    "group": "aidata",
+    "id": "mark-groq",
+    "source": "d:groq"
+  },
+  "Replicate": {
+    "group": "aidata",
+    "id": "mark-replicate",
+    "source": "a:replicate"
+  },
+  "LangGraph": {
+    "group": "aidata",
+    "id": "mark-langgraph",
+    "source": "a:langgraph-color"
+  },
+  "Midjourney": {
+    "group": "aidata",
+    "id": "mark-midjourney",
+    "source": "l:midjourney"
+  },
+  "Adobe Firefly": {
+    "group": "aidata",
+    "id": "mark-adobefirefly",
+    "source": "a:adobefirefly-color"
+  },
+  "Runway": {
+    "group": "aidata",
+    "id": "mark-runway",
+    "source": "l:runway-icon"
+  },
+  "Sora": {
+    "group": "aidata",
+    "id": "mark-sora",
+    "source": "a:sora-color"
+  },
+  "ElevenLabs": {
+    "group": "aidata",
+    "id": "mark-elevenlabs",
+    "source": "l:elevenlabs-icon"
+  },
+  "Stability AI": {
+    "group": "aidata",
+    "id": "mark-stabilityai",
+    "source": "l:stability-ai-icon"
+  },
+  "ComfyUI": {
+    "group": "aidata",
+    "id": "mark-comfyui",
+    "source": "a:comfyui-color"
+  },
+  "FLUX": {
+    "group": "aidata",
+    "id": "mark-flux",
+    "source": "a:flux"
+  },
+  "Kling AI": {
+    "group": "aidata",
+    "id": "mark-klingai",
+    "source": "a:kling-color"
+  },
+  "Pika": {
+    "group": "aidata",
+    "id": "mark-pika",
+    "source": "a:pika"
+  },
+  "Suno": {
+    "group": "aidata",
+    "id": "mark-suno",
+    "source": "a:suno"
+  },
+  "Ideogram": {
+    "group": "aidata",
+    "id": "mark-ideogram",
+    "source": "a:ideogram"
+  },
+  "CapCut": {
+    "group": "aidata",
+    "id": "mark-capcut",
+    "source": "a:capcut"
+  },
+  "PyTorch": {
+    "group": "aidata",
+    "id": "mark-pytorch",
+    "source": "l:pytorch-icon"
+  },
+  "TensorFlow": {
+    "group": "aidata",
+    "id": "mark-tensorflow",
+    "source": "l:tensorflow"
+  },
+  "scikit-learn": {
+    "group": "aidata",
+    "id": "mark-scikitlearn",
+    "source": "d:scikitlearn"
+  },
+  "pandas": {
+    "group": "aidata",
+    "id": "mark-pandas",
+    "source": "l:pandas-icon"
+  },
+  "NumPy": {
+    "group": "aidata",
+    "id": "mark-numpy",
+    "source": "l:numpy"
+  },
+  "Keras": {
+    "group": "aidata",
+    "id": "mark-keras",
+    "source": "d:keras"
+  },
+  "OpenCV": {
+    "group": "aidata",
+    "id": "mark-opencv",
+    "source": "l:opencv"
+  },
+  "Jupyter": {
+    "group": "aidata",
+    "id": "mark-jupyter",
+    "source": "l:jupyter"
+  },
+  "SciPy": {
+    "group": "aidata",
+    "id": "mark-scipy",
+    "source": "s:scipy"
+  },
+  "Anaconda": {
+    "group": "aidata",
+    "id": "mark-anaconda",
+    "source": "d:anaconda"
+  },
+  "NVIDIA": {
+    "group": "aidata",
+    "id": "mark-nvidia",
+    "source": "a:nvidia-color"
+  },
+  "spaCy": {
+    "group": "aidata",
+    "id": "mark-spacy",
+    "source": "d:spacy"
+  },
+  "MLflow": {
+    "group": "aidata",
+    "id": "mark-mlflow",
+    "source": "s:mlflow"
+  },
+  "Matplotlib": {
+    "group": "aidata",
+    "id": "mark-matplotlib",
+    "source": "d:matplotlib"
+  },
+  "Weights & Biases": {
+    "group": "aidata",
+    "id": "mark-weightsbiases",
+    "source": "l:wandb-icon"
+  },
+  "ONNX": {
+    "group": "aidata",
+    "id": "mark-onnx",
+    "source": "s:onnx"
+  },
+  "Kaggle": {
+    "group": "aidata",
+    "id": "mark-kaggle",
+    "source": "d:kaggle"
+  },
+  "Polars": {
+    "group": "aidata",
+    "id": "mark-polars",
+    "source": "s:polars"
+  },
+  "React": {
+    "group": "development",
+    "id": "mark-react",
+    "source": "l:react"
+  },
+  "Next.js": {
+    "group": "development",
+    "id": "mark-nextjs",
+    "source": "l:nextjs-icon"
+  },
+  "Vue.js": {
+    "group": "development",
+    "id": "mark-vuejs",
+    "source": "d:vuejs"
+  },
+  "Angular": {
+    "group": "development",
+    "id": "mark-angular",
+    "source": "l:angular-icon"
+  },
+  "Svelte": {
+    "group": "development",
+    "id": "mark-svelte",
+    "source": "l:svelte-icon"
+  },
+  "Nuxt": {
+    "group": "development",
+    "id": "mark-nuxt",
+    "source": "l:nuxt-icon"
+  },
+  "Astro": {
+    "group": "development",
+    "id": "mark-astro",
+    "source": "l:astro-icon"
+  },
+  "HTML5": {
+    "group": "development",
+    "id": "mark-html5",
+    "source": "l:html-5"
+  },
+  "CSS": {
+    "group": "development",
+    "id": "mark-css",
+    "source": "l:css"
+  },
+  "Tailwind CSS": {
+    "group": "development",
+    "id": "mark-tailwindcss",
+    "source": "l:tailwindcss-icon"
+  },
+  "Bootstrap": {
+    "group": "development",
+    "id": "mark-bootstrap",
+    "source": "l:bootstrap"
+  },
+  "Sass": {
+    "group": "development",
+    "id": "mark-sass",
+    "source": "l:sass"
+  },
+  "Material UI": {
+    "group": "development",
+    "id": "mark-materialui",
+    "source": "l:material-ui"
+  },
+  "Ant Design": {
+    "group": "development",
+    "id": "mark-antdesign",
+    "source": "l:ant-design"
+  },
+  "shadcn/ui": {
+    "group": "development",
+    "id": "mark-shadcnui",
+    "source": "s:shadcnui"
+  },
+  "Redux": {
+    "group": "development",
+    "id": "mark-redux",
+    "source": "l:redux"
+  },
+  "TanStack Query": {
+    "group": "development",
+    "id": "mark-tanstackquery",
+    "source": "d:tanstack"
+  },
+  "Vite": {
+    "group": "development",
+    "id": "mark-vite",
+    "source": "l:vite-icon"
+  },
+  "Webpack": {
+    "group": "development",
+    "id": "mark-webpack",
+    "source": "l:webpack"
+  },
+  "Babel": {
+    "group": "development",
+    "id": "mark-babel",
+    "source": "d:babel"
+  },
+  "jQuery": {
+    "group": "development",
+    "id": "mark-jquery",
+    "source": "d:jquery"
+  },
+  "Alpine.js": {
+    "group": "development",
+    "id": "mark-alpinejs",
+    "source": "l:alpinejs-icon"
+  },
+  "SolidJS": {
+    "group": "development",
+    "id": "mark-solidjs",
+    "source": "l:solidjs-icon"
+  },
+  "Remix": {
+    "group": "development",
+    "id": "mark-remix",
+    "source": "l:remix-icon"
+  },
+  "Storybook": {
+    "group": "development",
+    "id": "mark-storybook",
+    "source": "l:storybook-icon"
+  },
+  "GSAP": {
+    "group": "development",
+    "id": "mark-gsap",
+    "source": "s:gsap"
+  },
+  "Motion": {
+    "group": "development",
+    "id": "mark-motion",
+    "source": "d:motion"
+  },
+  "WebAssembly": {
+    "group": "development",
+    "id": "mark-webassembly",
+    "source": "l:webassembly"
+  },
+  "Node.js": {
+    "group": "development",
+    "id": "mark-nodejs",
+    "source": "l:nodejs-icon"
+  },
+  "Spring Boot": {
+    "group": "development",
+    "id": "mark-springboot",
+    "source": "d:springboot"
+  },
+  "FastAPI": {
+    "group": "development",
+    "id": "mark-fastapi",
+    "source": "l:fastapi-icon"
+  },
+  ".NET": {
+    "group": "development",
+    "id": "mark-net",
+    "source": "l:net"
+  },
+  "Django": {
+    "group": "development",
+    "id": "mark-django",
+    "source": "l:django-icon"
+  },
+  "Laravel": {
+    "group": "development",
+    "id": "mark-laravel",
+    "source": "l:laravel"
+  },
+  "Express": {
+    "group": "development",
+    "id": "mark-express",
+    "source": "d:express"
+  },
+  "NestJS": {
+    "group": "development",
+    "id": "mark-nestjs",
+    "source": "l:nestjs"
+  },
+  "Flask": {
+    "group": "development",
+    "id": "mark-flask",
+    "source": "l:flask"
+  },
+  "Ruby on Rails": {
+    "group": "development",
+    "id": "mark-rubyonrails",
+    "source": "s:rubyonrails"
+  },
+  "Symfony": {
+    "group": "development",
+    "id": "mark-symfony",
+    "source": "l:symfony"
+  },
+  "CodeIgniter": {
+    "group": "development",
+    "id": "mark-codeigniter",
+    "source": "l:codeigniter-icon"
+  },
+  "Deno": {
+    "group": "development",
+    "id": "mark-deno",
+    "source": "l:deno"
+  },
+  "Bun": {
+    "group": "development",
+    "id": "mark-bun",
+    "source": "l:bun"
+  },
+  "Go Fiber": {
+    "group": "development",
+    "id": "mark-gofiber",
+    "source": "d:fiber"
+  },
+  "Quarkus": {
+    "group": "development",
+    "id": "mark-quarkus",
+    "source": "l:quarkus-icon"
+  },
+  "Hibernate": {
+    "group": "development",
+    "id": "mark-hibernate",
+    "source": "l:hibernate"
+  },
+  "Prisma": {
+    "group": "development",
+    "id": "mark-prisma",
+    "source": "l:prisma"
+  },
+  "Drizzle ORM": {
+    "group": "development",
+    "id": "mark-drizzleorm",
+    "source": "l:drizzle-orm-icon"
+  },
+  "GraphQL": {
+    "group": "development",
+    "id": "mark-graphql",
+    "source": "l:graphql"
+  },
+  "gRPC": {
+    "group": "development",
+    "id": "mark-grpc",
+    "source": "d:grpc"
+  },
+  "Socket.IO": {
+    "group": "development",
+    "id": "mark-socketio",
+    "source": "l:socket-io"
+  },
+  "NGINX": {
+    "group": "development",
+    "id": "mark-nginx",
+    "source": "l:nginx"
+  },
+  "Apache HTTP Server": {
+    "group": "development",
+    "id": "mark-apachehttpserver",
+    "source": "d:apache"
+  },
+  "Flutter": {
+    "group": "development",
+    "id": "mark-flutter",
+    "source": "l:flutter-icon"
+  },
+  "React Native": {
+    "group": "development",
+    "id": "mark-reactnative",
+    "source": "d:reactnative"
+  },
+  "Android Studio": {
+    "group": "development",
+    "id": "mark-androidstudio",
+    "source": "d:androidstudio"
+  },
+  "Xcode": {
+    "group": "development",
+    "id": "mark-xcode",
+    "source": "l:xcode"
+  },
+  "Android": {
+    "group": "development",
+    "id": "mark-android",
+    "source": "l:android-icon"
+  },
+  "iOS": {
+    "group": "development",
+    "id": "mark-ios",
+    "source": "s:ios"
+  },
+  "Expo": {
+    "group": "development",
+    "id": "mark-expo",
+    "source": "l:expo-icon"
+  },
+  "Ionic": {
+    "group": "development",
+    "id": "mark-ionic",
+    "source": "l:ionic-icon"
+  },
+  "Capacitor": {
+    "group": "development",
+    "id": "mark-capacitor",
+    "source": "d:capacitor"
+  },
+  "Jetpack Compose": {
+    "group": "development",
+    "id": "mark-jetpackcompose",
+    "source": "d:jetpackcompose"
+  },
+  "Compose Multiplatform": {
+    "group": "development",
+    "id": "mark-composemultiplatform",
+    "source": "l:compose-multiplatform"
+  },
+  "Quasar": {
+    "group": "development",
+    "id": "mark-quasar",
+    "source": "d:quasar"
+  },
+  "Gradle": {
+    "group": "development",
+    "id": "mark-gradle",
+    "source": "l:gradle"
+  },
+  "CocoaPods": {
+    "group": "development",
+    "id": "mark-cocoapods",
+    "source": "l:cocoapods"
+  },
+  "Fastlane": {
+    "group": "development",
+    "id": "mark-fastlane",
+    "source": "l:fastlane"
+  },
+  "PostgreSQL": {
+    "group": "aidata",
+    "id": "mark-postgresql",
+    "source": "l:postgresql"
+  },
+  "MySQL": {
+    "group": "aidata",
+    "id": "mark-mysql",
+    "source": "l:mysql-icon"
+  },
+  "MongoDB": {
+    "group": "aidata",
+    "id": "mark-mongodb",
+    "source": "l:mongodb-icon"
+  },
+  "Redis": {
+    "group": "aidata",
+    "id": "mark-redis",
+    "source": "l:redis"
+  },
+  "SQLite": {
+    "group": "aidata",
+    "id": "mark-sqlite",
+    "source": "d:sqlite"
+  },
+  "Microsoft SQL Server": {
+    "group": "aidata",
+    "id": "mark-microsoftsqlserver",
+    "source": "d:microsoftsqlserver"
+  },
+  "MariaDB": {
+    "group": "aidata",
+    "id": "mark-mariadb",
+    "source": "l:mariadb-icon"
+  },
+  "Oracle Database": {
+    "group": "aidata",
+    "id": "mark-oracledatabase",
+    "source": "d:oracle"
+  },
+  "TimescaleDB": {
+    "group": "aidata",
+    "id": "mark-timescaledb",
+    "source": "s:timescale"
+  },
+  "Apache Cassandra": {
+    "group": "aidata",
+    "id": "mark-apachecassandra",
+    "source": "s:apachecassandra"
+  },
+  "Elasticsearch": {
+    "group": "aidata",
+    "id": "mark-elasticsearch",
+    "source": "l:elasticsearch"
+  },
+  "Neo4j": {
+    "group": "aidata",
+    "id": "mark-neo4j",
+    "source": "d:neo4j"
+  },
+  "CockroachDB": {
+    "group": "aidata",
+    "id": "mark-cockroachdb",
+    "source": "s:cockroachlabs"
+  },
+  "CouchDB": {
+    "group": "aidata",
+    "id": "mark-couchdb",
+    "source": "l:couchdb-icon"
+  },
+  "InfluxDB": {
+    "group": "aidata",
+    "id": "mark-influxdb",
+    "source": "l:influxdb-icon"
+  },
+  "ClickHouse": {
+    "group": "aidata",
+    "id": "mark-clickhouse",
+    "source": "l:clickhouse-icon"
+  },
+  "DuckDB": {
+    "group": "aidata",
+    "id": "mark-duckdb",
+    "source": "l:duckdb-icon"
+  },
+  "OpenSearch": {
+    "group": "aidata",
+    "id": "mark-opensearch",
+    "source": "l:opensearch-icon"
+  },
+  "Neon": {
+    "group": "aidata",
+    "id": "mark-neon",
+    "source": "l:neon-icon"
+  },
+  "Pinecone": {
+    "group": "aidata",
+    "id": "mark-pinecone",
+    "source": "l:pinecone-icon"
+  },
+  "Qdrant": {
+    "group": "aidata",
+    "id": "mark-qdrant",
+    "source": "l:qdrant-icon"
+  },
+  "Weaviate": {
+    "group": "aidata",
+    "id": "mark-weaviate",
+    "source": "l:weaviate-icon"
+  },
+  "MinIO": {
+    "group": "aidata",
+    "id": "mark-minio",
+    "source": "s:minio"
+  },
+  "PlanetScale": {
+    "group": "aidata",
+    "id": "mark-planetscale",
+    "source": "l:planetscale"
+  },
+  "Power BI": {
+    "group": "aidata",
+    "id": "mark-powerbi",
+    "source": "d:powerbi"
+  },
+  "Tableau": {
+    "group": "aidata",
+    "id": "mark-tableau",
+    "source": "l:tableau-icon"
+  },
+  "Apache Kafka": {
+    "group": "aidata",
+    "id": "mark-apachekafka",
+    "source": "d:apachekafka"
+  },
+  "Apache Spark": {
+    "group": "aidata",
+    "id": "mark-apachespark",
+    "source": "d:apachespark"
+  },
+  "Apache Airflow": {
+    "group": "aidata",
+    "id": "mark-apacheairflow",
+    "source": "d:apacheairflow"
+  },
+  "Databricks": {
+    "group": "aidata",
+    "id": "mark-databricks",
+    "source": "l:databricks-icon"
+  },
+  "Snowflake": {
+    "group": "aidata",
+    "id": "mark-snowflake",
+    "source": "l:snowflake-icon"
+  },
+  "BigQuery": {
+    "group": "aidata",
+    "id": "mark-bigquery",
+    "source": "s:googlebigquery"
+  },
+  "dbt": {
+    "group": "aidata",
+    "id": "mark-dbt",
+    "source": "l:dbt-icon"
+  },
+  "Apache Hadoop": {
+    "group": "aidata",
+    "id": "mark-apachehadoop",
+    "source": "s:apachehadoop"
+  },
+  "Apache Flink": {
+    "group": "aidata",
+    "id": "mark-apacheflink",
+    "source": "d:apacheflink"
+  },
+  "RabbitMQ": {
+    "group": "aidata",
+    "id": "mark-rabbitmq",
+    "source": "l:rabbitmq-icon"
+  },
+  "Apache Pulsar": {
+    "group": "aidata",
+    "id": "mark-apachepulsar",
+    "source": "s:apachepulsar"
+  },
+  "Metabase": {
+    "group": "aidata",
+    "id": "mark-metabase",
+    "source": "l:metabase"
+  },
+  "Apache Superset": {
+    "group": "aidata",
+    "id": "mark-apachesuperset",
+    "source": "l:apache-superset-icon"
+  },
+  "Grafana": {
+    "group": "aidata",
+    "id": "mark-grafana",
+    "source": "l:grafana"
+  },
+  "Microsoft Excel": {
+    "group": "aidata",
+    "id": "mark-microsoftexcel",
+    "source": "v:microsoftexcel"
+  },
+  "Google Sheets": {
+    "group": "aidata",
+    "id": "mark-googlesheets",
+    "source": "s:googlesheets"
+  },
+  "Looker Studio": {
+    "group": "aidata",
+    "id": "mark-lookerstudio",
+    "source": "l:google-data-studio"
+  },
+  "Docker": {
+    "group": "cloudsecurity",
+    "id": "mark-docker",
+    "source": "l:docker-icon"
+  },
+  "Kubernetes": {
+    "group": "cloudsecurity",
+    "id": "mark-kubernetes",
+    "source": "l:kubernetes"
+  },
+  "GitHub Actions": {
+    "group": "cloudsecurity",
+    "id": "mark-githubactions",
+    "source": "l:github-actions"
+  },
+  "Terraform": {
+    "group": "cloudsecurity",
+    "id": "mark-terraform",
+    "source": "l:terraform-icon"
+  },
+  "Jenkins": {
+    "group": "cloudsecurity",
+    "id": "mark-jenkins",
+    "source": "l:jenkins"
+  },
+  "Ansible": {
+    "group": "cloudsecurity",
+    "id": "mark-ansible",
+    "source": "l:ansible"
+  },
+  "Helm": {
+    "group": "cloudsecurity",
+    "id": "mark-helm",
+    "source": "l:helm"
+  },
+  "Argo CD": {
+    "group": "cloudsecurity",
+    "id": "mark-argocd",
+    "source": "d:argocd"
+  },
+  "Azure DevOps": {
+    "group": "cloudsecurity",
+    "id": "mark-azuredevops",
+    "source": "d:azuredevops"
+  },
+  "GitLab CI": {
+    "group": "cloudsecurity",
+    "id": "mark-gitlabci",
+    "source": "d:gitlab"
+  },
+  "CircleCI": {
+    "group": "cloudsecurity",
+    "id": "mark-circleci",
+    "source": "l:circleci"
+  },
+  "Travis CI": {
+    "group": "cloudsecurity",
+    "id": "mark-travisci",
+    "source": "l:travis-ci"
+  },
+  "Pulumi": {
+    "group": "cloudsecurity",
+    "id": "mark-pulumi",
+    "source": "l:pulumi-icon"
+  },
+  "Vagrant": {
+    "group": "cloudsecurity",
+    "id": "mark-vagrant",
+    "source": "l:vagrant-icon"
+  },
+  "Podman": {
+    "group": "cloudsecurity",
+    "id": "mark-podman",
+    "source": "d:podman"
+  },
+  "Packer": {
+    "group": "cloudsecurity",
+    "id": "mark-packer",
+    "source": "l:packer"
+  },
+  "Istio": {
+    "group": "cloudsecurity",
+    "id": "mark-istio",
+    "source": "d:istio"
+  },
+  "Rancher": {
+    "group": "cloudsecurity",
+    "id": "mark-rancher",
+    "source": "l:rancher-icon"
+  },
+  "Traefik": {
+    "group": "cloudsecurity",
+    "id": "mark-traefik",
+    "source": "l:traefik-proxy-icon"
+  },
+  "Apache Maven": {
+    "group": "cloudsecurity",
+    "id": "mark-apachemaven",
+    "source": "s:apachemaven"
+  },
+  "npm": {
+    "group": "cloudsecurity",
+    "id": "mark-npm",
+    "source": "l:npm-icon"
+  },
+  "pnpm": {
+    "group": "cloudsecurity",
+    "id": "mark-pnpm",
+    "source": "l:pnpm"
+  },
+  "Yarn": {
+    "group": "cloudsecurity",
+    "id": "mark-yarn",
+    "source": "l:yarn"
+  },
+  "Playwright": {
+    "group": "engineering",
+    "id": "mark-playwright",
+    "source": "l:playwright"
+  },
+  "Vitest": {
+    "group": "engineering",
+    "id": "mark-vitest",
+    "source": "l:vitest"
+  },
+  "JUnit": {
+    "group": "engineering",
+    "id": "mark-junit",
+    "source": "d:junit"
+  },
+  "Cypress": {
+    "group": "engineering",
+    "id": "mark-cypress",
+    "source": "l:cypress-icon"
+  },
+  "Jest": {
+    "group": "engineering",
+    "id": "mark-jest",
+    "source": "l:jest"
+  },
+  "Selenium": {
+    "group": "engineering",
+    "id": "mark-selenium",
+    "source": "l:selenium"
+  },
+  "Appium": {
+    "group": "engineering",
+    "id": "mark-appium",
+    "source": "l:appium"
+  },
+  "pytest": {
+    "group": "engineering",
+    "id": "mark-pytest",
+    "source": "d:pytest"
+  },
+  "Mocha": {
+    "group": "engineering",
+    "id": "mark-mocha",
+    "source": "l:mocha"
+  },
+  "Testing Library": {
+    "group": "engineering",
+    "id": "mark-testinglibrary",
+    "source": "l:testing-library"
+  },
+  "k6": {
+    "group": "engineering",
+    "id": "mark-k6",
+    "source": "d:k6"
+  },
+  "Apache JMeter": {
+    "group": "engineering",
+    "id": "mark-apachejmeter",
+    "source": "s:apachejmeter"
+  },
+  "OpenTelemetry": {
+    "group": "engineering",
+    "id": "mark-opentelemetry",
+    "source": "l:opentelemetry-icon"
+  },
+  "Prometheus": {
+    "group": "engineering",
+    "id": "mark-prometheus",
+    "source": "l:prometheus"
+  },
+  "Sentry": {
+    "group": "engineering",
+    "id": "mark-sentry",
+    "source": "l:sentry-icon"
+  },
+  "Datadog": {
+    "group": "engineering",
+    "id": "mark-datadog",
+    "source": "l:datadog-icon"
+  },
+  "New Relic": {
+    "group": "engineering",
+    "id": "mark-newrelic",
+    "source": "l:new-relic-icon"
+  },
+  "Kibana": {
+    "group": "engineering",
+    "id": "mark-kibana",
+    "source": "l:kibana"
+  },
+  "Logstash": {
+    "group": "engineering",
+    "id": "mark-logstash",
+    "source": "l:logstash"
+  },
+  "Loki": {
+    "group": "engineering",
+    "id": "mark-loki",
+    "source": "d:grafanaloki"
+  },
+  "Jaeger": {
+    "group": "engineering",
+    "id": "mark-jaeger",
+    "source": "s:jaeger"
+  },
+  "Splunk": {
+    "group": "engineering",
+    "id": "mark-splunk",
+    "source": "s:splunk"
+  },
+  "PagerDuty": {
+    "group": "engineering",
+    "id": "mark-pagerduty",
+    "source": "l:pagerduty-icon"
+  },
+  "MQTT": {
+    "group": "featured",
+    "id": "mark-mqtt",
+    "source": "s:mqtt"
+  },
+  "Arduino": {
+    "group": "featured",
+    "id": "mark-arduino",
+    "source": "l:arduino"
+  },
+  "Raspberry Pi": {
+    "group": "featured",
+    "id": "mark-raspberrypi",
+    "source": "l:raspberry-pi"
+  },
+  "ESP32": {
+    "group": "featured",
+    "id": "mark-esp32",
+    "source": "s:espressif"
+  },
+  "Node-RED": {
+    "group": "featured",
+    "id": "mark-nodered",
+    "source": "d:nodered"
+  },
+  "Home Assistant": {
+    "group": "featured",
+    "id": "mark-homeassistant",
+    "source": "d:homeassistant"
+  },
+  "PlatformIO": {
+    "group": "productsmedia",
+    "id": "mark-platformio",
+    "source": "l:platformio"
+  },
+  "MicroPython": {
+    "group": "productsmedia",
+    "id": "mark-micropython",
+    "source": "l:micro-python"
+  },
+  "Bluetooth": {
+    "group": "productsmedia",
+    "id": "mark-bluetooth",
+    "source": "l:bluetooth"
+  },
+  "Zigbee": {
+    "group": "productsmedia",
+    "id": "mark-zigbee",
+    "source": "l:zigbee"
+  },
+  "Eclipse Mosquitto": {
+    "group": "productsmedia",
+    "id": "mark-eclipsemosquitto",
+    "source": "s:eclipsemosquitto"
+  },
+  "Arm": {
+    "group": "productsmedia",
+    "id": "mark-arm",
+    "source": "s:arm"
+  },
+  "Adafruit": {
+    "group": "productsmedia",
+    "id": "mark-adafruit",
+    "source": "s:adafruit"
+  },
+  "Nordic Semiconductor": {
+    "group": "productsmedia",
+    "id": "mark-nordicsemiconductor",
+    "source": "s:nordicsemiconductor"
+  },
+  "ROS": {
+    "group": "productsmedia",
+    "id": "mark-ros",
+    "source": "d:ros"
+  },
+  "OpenWrt": {
+    "group": "productsmedia",
+    "id": "mark-openwrt",
+    "source": "s:openwrt"
+  },
+  "STMicroelectronics": {
+    "group": "productsmedia",
+    "id": "mark-stmicroelectronics",
+    "source": "s:stmicroelectronics"
+  },
+  "Unity": {
+    "group": "productsmedia",
+    "id": "mark-unity",
+    "source": "l:unity"
+  },
+  "Unreal Engine": {
+    "group": "productsmedia",
+    "id": "mark-unrealengine",
+    "source": "l:unrealengine-icon"
+  },
+  "Godot": {
+    "group": "productsmedia",
+    "id": "mark-godot",
+    "source": "l:godot-icon"
+  },
+  "Blender": {
+    "group": "productsmedia",
+    "id": "mark-blender",
+    "source": "l:blender"
+  },
+  "Three.js": {
+    "group": "productsmedia",
+    "id": "mark-threejs",
+    "source": "l:threejs"
+  },
+  "WebGL": {
+    "group": "productsmedia",
+    "id": "mark-webgl",
+    "source": "d:webgl"
+  },
+  "OpenGL": {
+    "group": "productsmedia",
+    "id": "mark-opengl",
+    "source": "d:opengl"
+  },
+  "Vulkan": {
+    "group": "productsmedia",
+    "id": "mark-vulkan",
+    "source": "d:vulkan"
+  },
+  "Babylon.js": {
+    "group": "productsmedia",
+    "id": "mark-babylonjs",
+    "source": "d:babylonjs"
+  },
+  "PixiJS": {
+    "group": "productsmedia",
+    "id": "mark-pixijs",
+    "source": "d:pixijs"
+  },
+  "PlayCanvas": {
+    "group": "productsmedia",
+    "id": "mark-playcanvas",
+    "source": "s:playcanvas"
+  },
+  "Cocos Creator": {
+    "group": "productsmedia",
+    "id": "mark-cocoscreator",
+    "source": "s:cocos"
+  },
+  "Autodesk Maya": {
+    "group": "productsmedia",
+    "id": "mark-autodeskmaya",
+    "source": "s:autodeskmaya"
+  },
+  "GameMaker": {
+    "group": "productsmedia",
+    "id": "mark-gamemaker",
+    "source": "s:gamemaker"
+  },
+  "A-Frame": {
+    "group": "productsmedia",
+    "id": "mark-aframe",
+    "source": "d:aframe"
+  },
+  "WebGPU": {
+    "group": "productsmedia",
+    "id": "mark-webgpu",
+    "source": "l:webgpu"
+  },
+  "Adobe Photoshop": {
+    "group": "productsmedia",
+    "id": "mark-adobephotoshop",
+    "source": "l:adobe-photoshop"
+  },
+  "Adobe Illustrator": {
+    "group": "productsmedia",
+    "id": "mark-adobeillustrator",
+    "source": "l:adobe-illustrator"
+  },
+  "Adobe Premiere Pro": {
+    "group": "productsmedia",
+    "id": "mark-adobepremierepro",
+    "source": "l:adobe-premiere"
+  },
+  "Adobe After Effects": {
+    "group": "productsmedia",
+    "id": "mark-adobeaftereffects",
+    "source": "l:adobe-after-effects"
+  },
+  "Adobe XD": {
+    "group": "productsmedia",
+    "id": "mark-adobexd",
+    "source": "l:adobe-xd"
+  },
+  "Adobe InDesign": {
+    "group": "productsmedia",
+    "id": "mark-adobeindesign",
+    "source": "l:adobe-indesign"
+  },
+  "Adobe Lightroom": {
+    "group": "productsmedia",
+    "id": "mark-adobelightroom",
+    "source": "l:adobe-lightroom"
+  },
+  "Adobe Audition": {
+    "group": "productsmedia",
+    "id": "mark-adobeaudition",
+    "source": "v:adobeaudition"
+  },
+  "Sketch": {
+    "group": "productsmedia",
+    "id": "mark-sketch",
+    "source": "l:sketch"
+  },
+  "Canva": {
+    "group": "productsmedia",
+    "id": "mark-canva",
+    "source": "d:canva"
+  },
+  "Framer": {
+    "group": "productsmedia",
+    "id": "mark-framer",
+    "source": "l:framer"
+  },
+  "InVision": {
+    "group": "productsmedia",
+    "id": "mark-invision",
+    "source": "l:invision-icon"
+  },
+  "Affinity Designer": {
+    "group": "productsmedia",
+    "id": "mark-affinitydesigner",
+    "source": "v:affinitydesigner"
+  },
+  "DaVinci Resolve": {
+    "group": "productsmedia",
+    "id": "mark-davinciresolve",
+    "source": "s:davinciresolve"
+  },
+  "Inkscape": {
+    "group": "productsmedia",
+    "id": "mark-inkscape",
+    "source": "d:inkscape"
+  },
+  "GIMP": {
+    "group": "productsmedia",
+    "id": "mark-gimp",
+    "source": "d:gimp"
+  },
+  "Audacity": {
+    "group": "productsmedia",
+    "id": "mark-audacity",
+    "source": "s:audacity"
+  },
+  "OBS Studio": {
+    "group": "productsmedia",
+    "id": "mark-obsstudio",
+    "source": "s:obsstudio"
+  },
+  "FFmpeg": {
+    "group": "productsmedia",
+    "id": "mark-ffmpeg",
+    "source": "l:ffmpeg-icon"
+  },
+  "LottieFiles": {
+    "group": "productsmedia",
+    "id": "mark-lottiefiles",
+    "source": "s:lottiefiles"
+  },
+  "Google Search Console": {
+    "group": "productsmedia",
+    "id": "mark-googlesearchconsole",
+    "source": "l:google-search-console"
+  },
+  "Google Analytics 4": {
+    "group": "productsmedia",
+    "id": "mark-googleanalytics4",
+    "source": "l:google-analytics"
+  },
+  "Google Tag Manager": {
+    "group": "productsmedia",
+    "id": "mark-googletagmanager",
+    "source": "l:google-tag-manager"
+  },
+  "Lighthouse": {
+    "group": "productsmedia",
+    "id": "mark-lighthouse",
+    "source": "l:lighthouse"
+  },
+  "Google Ads": {
+    "group": "productsmedia",
+    "id": "mark-googleads",
+    "source": "l:google-ads"
+  },
+  "Meta Ads": {
+    "group": "productsmedia",
+    "id": "mark-metaads",
+    "source": "a:meta-color"
+  },
+  "LinkedIn": {
+    "group": "productsmedia",
+    "id": "mark-linkedin",
+    "source": "l:linkedin-icon"
+  },
+  "YouTube": {
+    "group": "productsmedia",
+    "id": "mark-youtube",
+    "source": "l:youtube-icon"
+  },
+  "TikTok": {
+    "group": "productsmedia",
+    "id": "mark-tiktok",
+    "source": "l:tiktok-icon"
+  },
+  "Instagram": {
+    "group": "productsmedia",
+    "id": "mark-instagram",
+    "source": "l:instagram-icon"
+  },
+  "Mailchimp": {
+    "group": "productsmedia",
+    "id": "mark-mailchimp",
+    "source": "l:mailchimp-icon"
+  },
+  "HubSpot": {
+    "group": "productsmedia",
+    "id": "mark-hubspot",
+    "source": "s:hubspot"
+  },
+  "Semrush": {
+    "group": "productsmedia",
+    "id": "mark-semrush",
+    "source": "s:semrush"
+  },
+  "Hotjar": {
+    "group": "productsmedia",
+    "id": "mark-hotjar",
+    "source": "l:hotjar-icon"
+  },
+  "Google Marketing Platform": {
+    "group": "productsmedia",
+    "id": "mark-googlemarketingplatform",
+    "source": "l:google-marketing-platform"
+  },
+  "Brevo": {
+    "group": "productsmedia",
+    "id": "mark-brevo",
+    "source": "s:brevo"
+  },
+  "Buffer": {
+    "group": "productsmedia",
+    "id": "mark-buffer",
+    "source": "l:buffer"
+  },
+  "Google AdSense": {
+    "group": "productsmedia",
+    "id": "mark-googleadsense",
+    "source": "l:google-adsense"
+  },
+  "WordPress": {
+    "group": "development",
+    "id": "mark-wordpress",
+    "source": "l:wordpress-icon"
+  },
+  "WooCommerce": {
+    "group": "development",
+    "id": "mark-woocommerce",
+    "source": "l:woocommerce-icon"
+  },
+  "Shopify": {
+    "group": "development",
+    "id": "mark-shopify",
+    "source": "l:shopify"
+  },
+  "Magento": {
+    "group": "development",
+    "id": "mark-magento",
+    "source": "l:magento"
+  },
+  "Drupal": {
+    "group": "development",
+    "id": "mark-drupal",
+    "source": "l:drupal-icon"
+  },
+  "Webflow": {
+    "group": "development",
+    "id": "mark-webflow",
+    "source": "d:webflow"
+  },
+  "Strapi": {
+    "group": "development",
+    "id": "mark-strapi",
+    "source": "l:strapi-icon"
+  },
+  "Sanity": {
+    "group": "development",
+    "id": "mark-sanity",
+    "source": "d:sanity"
+  },
+  "Contentful": {
+    "group": "development",
+    "id": "mark-contentful",
+    "source": "l:contentful"
+  },
+  "Ghost": {
+    "group": "development",
+    "id": "mark-ghost",
+    "source": "d:ghost"
+  },
+  "Wix": {
+    "group": "development",
+    "id": "mark-wix",
+    "source": "s:wix"
+  },
+  "Squarespace": {
+    "group": "development",
+    "id": "mark-squarespace",
+    "source": "l:squarespace"
+  },
+  "Odoo": {
+    "group": "development",
+    "id": "mark-odoo",
+    "source": "s:odoo"
+  },
+  "SAP": {
+    "group": "development",
+    "id": "mark-sap",
+    "source": "s:sap"
+  },
+  "Salesforce": {
+    "group": "development",
+    "id": "mark-salesforce",
+    "source": "l:salesforce"
+  },
+  "Stripe": {
+    "group": "development",
+    "id": "mark-stripe",
+    "source": "s:stripe"
+  },
+  "PayPal": {
+    "group": "development",
+    "id": "mark-paypal",
+    "source": "l:paypal"
+  },
+  "Square": {
+    "group": "development",
+    "id": "mark-square",
+    "source": "l:square"
+  },
+  "Google Pay": {
+    "group": "development",
+    "id": "mark-googlepay",
+    "source": "l:google-pay-icon"
+  },
+  "Apple Pay": {
+    "group": "development",
+    "id": "mark-applepay",
+    "source": "s:applepay"
+  },
+  "Twilio": {
+    "group": "development",
+    "id": "mark-twilio",
+    "source": "l:twilio-icon"
+  },
+  "SendGrid": {
+    "group": "development",
+    "id": "mark-sendgrid",
+    "source": "l:sendgrid-icon"
+  },
+  "Jira": {
+    "group": "engineering",
+    "id": "mark-jira",
+    "source": "l:jira"
+  },
+  "Confluence": {
+    "group": "engineering",
+    "id": "mark-confluence",
+    "source": "l:confluence"
+  },
+  "Notion": {
+    "group": "engineering",
+    "id": "mark-notion",
+    "source": "l:notion-icon"
+  },
+  "Slack": {
+    "group": "engineering",
+    "id": "mark-slack",
+    "source": "l:slack-icon"
+  },
+  "Microsoft Teams": {
+    "group": "engineering",
+    "id": "mark-microsoftteams",
+    "source": "l:microsoft-teams"
+  },
+  "Trello": {
+    "group": "engineering",
+    "id": "mark-trello",
+    "source": "l:trello"
+  },
+  "Asana": {
+    "group": "engineering",
+    "id": "mark-asana",
+    "source": "l:asana-icon"
+  },
+  "Linear": {
+    "group": "engineering",
+    "id": "mark-linear",
+    "source": "l:linear-icon"
+  },
+  "ClickUp": {
+    "group": "engineering",
+    "id": "mark-clickup",
+    "source": "l:clickup-icon"
+  },
+  "Miro": {
+    "group": "engineering",
+    "id": "mark-miro",
+    "source": "l:miro-icon"
+  },
+  "Monday.com": {
+    "group": "engineering",
+    "id": "mark-mondaycom",
+    "source": "l:monday-icon"
+  },
+  "Discord": {
+    "group": "engineering",
+    "id": "mark-discord",
+    "source": "l:discord-icon"
+  },
+  "Zoom": {
+    "group": "engineering",
+    "id": "mark-zoom",
+    "source": "l:zoom-icon"
+  },
+  "Google Meet": {
+    "group": "engineering",
+    "id": "mark-googlemeet",
+    "source": "l:google-meet"
+  },
+  "Google Drive": {
+    "group": "engineering",
+    "id": "mark-googledrive",
+    "source": "l:google-drive"
+  },
+  "Google Calendar": {
+    "group": "engineering",
+    "id": "mark-googlecalendar",
+    "source": "l:google-calendar"
+  },
+  "Dropbox": {
+    "group": "engineering",
+    "id": "mark-dropbox",
+    "source": "l:dropbox"
+  },
+  "WhatsApp": {
+    "group": "engineering",
+    "id": "mark-whatsapp",
+    "source": "l:whatsapp-icon"
+  },
+  "Airtable": {
+    "group": "engineering",
+    "id": "mark-airtable",
+    "source": "l:airtable"
+  },
+  "MapLibre": {
+    "group": "productsmedia",
+    "id": "mark-maplibre",
+    "source": "s:maplibre"
+  },
+  "Mapbox": {
+    "group": "productsmedia",
+    "id": "mark-mapbox",
+    "source": "l:mapbox-icon"
+  },
+  "Leaflet": {
+    "group": "productsmedia",
+    "id": "mark-leaflet",
+    "source": "d:leaflet"
+  },
+  "OpenStreetMap": {
+    "group": "productsmedia",
+    "id": "mark-openstreetmap",
+    "source": "s:openstreetmap"
+  },
+  "Google Maps": {
+    "group": "productsmedia",
+    "id": "mark-googlemaps",
+    "source": "l:google-maps"
+  },
+  "QGIS": {
+    "group": "productsmedia",
+    "id": "mark-qgis",
+    "source": "s:qgis"
+  },
+  "Cesium": {
+    "group": "productsmedia",
+    "id": "mark-cesium",
+    "source": "s:cesium"
+  },
+  "Electron": {
+    "group": "development",
+    "id": "mark-electron",
+    "source": "l:electron"
+  },
+  "Tauri": {
+    "group": "development",
+    "id": "mark-tauri",
+    "source": "l:tauri"
+  },
+  "Qt": {
+    "group": "development",
+    "id": "mark-qt",
+    "source": "l:qt"
+  },
+  "WebKit": {
+    "group": "development",
+    "id": "mark-webkit",
+    "source": "l:webkit"
+  },
+  "Chrome": {
+    "group": "development",
+    "id": "mark-chrome",
+    "source": "l:chrome"
+  },
+  "Firefox": {
+    "group": "development",
+    "id": "mark-firefox",
+    "source": "l:firefox"
+  },
+  "Safari": {
+    "group": "development",
+    "id": "mark-safari",
+    "source": "l:safari"
+  },
+  "Microsoft Edge": {
+    "group": "development",
+    "id": "mark-microsoftedge",
+    "source": "l:microsoft-edge"
+  },
+  "Opera": {
+    "group": "development",
+    "id": "mark-opera",
+    "source": "l:opera"
+  },
+  "Brave": {
+    "group": "development",
+    "id": "mark-brave",
+    "source": "l:brave"
+  },
+  "Azure Functions": {
+    "group": "cloudsecurity",
+    "id": "mark-azurefunctions",
+    "source": "v:azurefunctions"
+  },
+  "Azure SQL Database": {
+    "group": "cloudsecurity",
+    "id": "mark-azuresqldatabase",
+    "source": "d:azuresqldatabase"
+  },
+  "Azure Data Factory": {
+    "group": "cloudsecurity",
+    "id": "mark-azuredatafactory",
+    "source": "d:azuredatafactory"
+  },
+  "Azure Logic Apps": {
+    "group": "cloudsecurity",
+    "id": "mark-azurelogicapps",
+    "source": "d:azurelogicapps"
+  },
+  "Azure Pipelines": {
+    "group": "cloudsecurity",
+    "id": "mark-azurepipelines",
+    "source": "v:azurepipelines"
+  },
+  "Cloud Storage": {
+    "group": "cloudsecurity",
+    "id": "mark-cloudstorage",
+    "source": "s:googlecloudstorage"
+  },
+  "Cloud Functions": {
+    "group": "cloudsecurity",
+    "id": "mark-cloudfunctions",
+    "source": "l:google-cloud-functions"
+  },
+  "Cloud Spanner": {
+    "group": "cloudsecurity",
+    "id": "mark-cloudspanner",
+    "source": "s:googlecloudspanner"
+  },
+  "Cloud Composer": {
+    "group": "cloudsecurity",
+    "id": "mark-cloudcomposer",
+    "source": "s:googlecloudcomposer"
+  },
+  "Dataflow": {
+    "group": "cloudsecurity",
+    "id": "mark-dataflow",
+    "source": "s:googledataflow"
+  },
+  "Dataproc": {
+    "group": "cloudsecurity",
+    "id": "mark-dataproc",
+    "source": "s:googledataproc"
+  },
+  "Linux": {
+    "group": "engineering",
+    "id": "mark-linux",
+    "source": "d:linux"
+  },
+  "Ubuntu": {
+    "group": "engineering",
+    "id": "mark-ubuntu",
+    "source": "l:ubuntu"
+  },
+  "Windows": {
+    "group": "engineering",
+    "id": "mark-windows",
+    "source": "d:windows11"
+  },
+  "macOS": {
+    "group": "engineering",
+    "id": "mark-macos",
+    "source": "l:macos-icon"
+  },
+  "Debian": {
+    "group": "engineering",
+    "id": "mark-debian",
+    "source": "l:debian"
+  },
+  "Fedora": {
+    "group": "engineering",
+    "id": "mark-fedora",
+    "source": "l:fedora"
+  },
+  "Red Hat": {
+    "group": "engineering",
+    "id": "mark-redhat",
+    "source": "l:redhat-icon"
+  },
+  "CentOS": {
+    "group": "engineering",
+    "id": "mark-centos",
+    "source": "l:centos-icon"
+  },
+  "Arch Linux": {
+    "group": "engineering",
+    "id": "mark-archlinux",
+    "source": "l:archlinux"
+  },
+  "Alpine Linux": {
+    "group": "engineering",
+    "id": "mark-alpinelinux",
+    "source": "s:alpinelinux"
+  },
+  "Kali Linux": {
+    "group": "engineering",
+    "id": "mark-kalilinux",
+    "source": "d:kalilinux"
+  },
+  "openSUSE": {
+    "group": "engineering",
+    "id": "mark-opensuse",
+    "source": "d:opensuse"
+  },
+  "FreeBSD": {
+    "group": "engineering",
+    "id": "mark-freebsd",
+    "source": "l:freebsd"
+  },
+  "Windows Terminal": {
+    "group": "engineering",
+    "id": "mark-windowsterminal",
+    "source": "v:windowsterminal"
+  },
+  "Zsh": {
+    "group": "engineering",
+    "id": "mark-zsh",
+    "source": "l:zsh"
+  },
+  "iTerm2": {
+    "group": "engineering",
+    "id": "mark-iterm2",
+    "source": "s:iterm2"
+  },
+  "tmux": {
+    "group": "engineering",
+    "id": "mark-tmux",
+    "source": "d:tmux"
+  }
+}

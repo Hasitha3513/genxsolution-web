@@ -1,0 +1,35 @@
+// Offline checks. Does not contact FormSubmit or submit personal data.
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const {careers,checkedJobs,recipient}=require('./careers.cjs');
+const {today,validateCV}=require('../dist/careers.js');
+const content=fs.readFileSync('dist/careers/index.html','utf8');
+const partial=content.match(/<form class="gx-form" id="cv-form"[\s\S]*?<\/form>/)[0];
+assert(partial.includes('action="https://formsubmit.co/'+recipient+'" method="post" enctype="multipart/form-data"'));
+assert(partial.includes('name="attachment"')&&partial.includes('type="file"'));
+assert(partial.includes('name="email"')&&partial.includes('name="Consent"'));
+assert(!partial.includes('_captcha'));
+assert(!/\/api\/hiring|careers\/admin|Sign in with ChatGPT|Hiring login/i.test(content));
+assert(!fs.existsSync('dist/hiring.js'));
+assert(!fs.existsSync('dist/careers/admin'));
+assert(!/localStorage|indexedDB|sessionStorage|fetch\(/.test(fs.readFileSync('dist/careers.js','utf8')));
+const job={id:'engineer',title:'QA & <engineering>',location:'Colombo',department:'Delivery',contract:'Full-time',arrangement:'Hybrid',description:'Test a product.',requirements:'Read requirements.',deadline:'2099-11-11'};
+const sample=careers(()=>'',()=>'',[job]);
+assert(sample.includes('data-role="engineer"')&&sample.includes('data-apply="engineer"'));
+assert(sample.includes('QA &amp; &lt;engineering&gt;')&&!sample.includes('<engineering>'));
+assert.throws(()=>checkedJobs([job,job]));
+assert.throws(()=>checkedJobs([{...job,id:'bad id'}]));
+assert.throws(()=>checkedJobs([{...job,deadline:'2026-02-30'}]));
+assert.equal(today(new Date('2026-12-27T18:29:59Z')),'2026-12-27');
+assert.equal(today(new Date('2026-12-27T18:30:00Z')),'2026-12-28');
+(async()=>{
+ const pdf=(str,name='test.pdf',type='application/pdf')=>new File([str],name,{type});
+ assert.equal(await validateCV(pdf('%PDF-1.7\n','document.PDF')),'');
+ assert.equal(await validateCV(pdf('%PDF-1.4\n','cv.pdf','')),'');
+ assert(await validateCV(null));
+ assert(await validateCV(pdf('')));
+ assert(await validateCV(pdf('%PDF-1.4','bad.txt','text/plain')));
+ assert(await validateCV(pdf('not a PDF')));
+ assert(await validateCV(pdf('%PDF-'+'a'.repeat(5242880))));
+ assert.equal(await validateCV(pdf('%PDF-'+'a'.repeat(5242880-5))),'');
+ console.log('Careers form, role labels, deadlines, attachment checks and login removal verified.');
+})().catch(err=>{console.error(err);process.exitCode=1});

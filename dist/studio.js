@@ -1,7 +1,7 @@
 'use strict';
 const services=[['blocks','Custom software'],['spark','AI solutions'],['sensor','IoT solutions'],['phone','Mobile apps'],['game','Game development'],['speaker','Digital marketing'],['code','Web development'],['layers','Business systems'],['pen','UI/UX design'],['cloud','Cloud solutions']];
 $('#ticker').innerHTML=('<div class="belt">'+services.map(([s,t])=>'<span>'+icon(s)+t+'</span>').join('')+'</div>').repeat(3);
-const navLinks=all('#nav a');
+const navLinks=all('#nav a').filter(a=>a.hash||a.pathname==='/services/');
 function markScroll(){
  const over=$('.panorama').getBoundingClientRect().bottom>100;
  $('#header').classList.toggle('over-photo',over);

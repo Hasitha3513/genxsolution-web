@@ -43,6 +43,8 @@ async function check(page,pages,origin,map,robots){
  const hasSchema=types.every(type=>graph.some(n=>n?.['@type']===type));
  const images=all('img'),alt=images.every(img=>img.hasAttribute('alt'));
  const mediaChecks=images.map(img=>exists(new URL(img.getAttribute('src'),location.origin+path).pathname,'image'));
+ const sprites=new Set(all('svg.gx-brand use[href]').map(use=>new URL(use.getAttribute('href'),location.origin+path).pathname));
+ for(const url of sprites)mediaChecks.push(exists(url,'image'));
  let videoMatched=true;
  const videos=all('video');
  for(const video of videos){

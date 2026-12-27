@@ -27,6 +27,8 @@ if(matchMedia('(prefers-reduced-motion:reduce)').matches)ui.classList.add('still
 <script src="/systems.js" defer></script>
 <script src="/projects.js" defer></script>
 <script src="/signal.js" defer></script>
+<link rel="stylesheet" href="/company.css">
+<script src="/company.js" defer></script>
 </head>
 <body class="front">
 <a class="skip" href="#main" id="skip">Skip to content</a>
@@ -34,7 +36,7 @@ if(matchMedia('(prefers-reduced-motion:reduce)').matches)ui.classList.add('still
   <div class="wrap bar">
     <a href="#home" class="brand"><img src="assets/genx.png" width="1050" height="146" alt="GenX Solutions (Pvt) Ltd. home"></a>
     <nav id="nav" aria-label="Main menu">
-      <a href="/services/">Services</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#about">About</a>
+      <a href="/services/">Services</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#about">About</a><a href="/careers/">Careers</a>
     </nav>
     <div class="end">
       <button class="talk" data-brief>Start a project <i data-i="plus"></i></button>
@@ -118,8 +120,9 @@ if(matchMedia('(prefers-reduced-motion:reduce)').matches)ui.classList.add('still
     <div class="section-head reveal"><div class="eyebrow"><span class="slashes"></span>About GenX</div><h2>Meet <em>GenX.</em></h2><button class="ion-model sculpture" id="aboutModel" aria-label="Rotate the continuous loop using arrow keys or drag"><canvas id="aboutArt" aria-hidden="true"></canvas></button></div>
     <div class="about-text reveal"><p>GenX Solutions (Pvt) Ltd. brings software engineering, AI, connected devices, game design and digital marketing together.</p><p>You can bring us a single challenge or a whole product. We can take a sensor reading from a factory floor to a mobile screen, or a game from its first playable level to a launch campaign.</p><button data-brief class="btn solid">Start a project<i data-i="plus"></i></button></div>
   </div></section>
+  <!-- stack -->
 </main>
-<footer><div class="wrap foot"><a href="#home" class="brand"><img src="assets/genx.png" width="1050" height="146" alt="GenX Solutions home"></a><a href="#home">Back to top</a></div></footer>
+<footer><div class="wrap foot"><a href="#home" class="brand"><img src="assets/genx.png" width="1050" height="146" alt="GenX Solutions home"></a><a href="/careers/">Careers</a><a href="/technologies/">Technologies</a><a href="#home">Back to top</a></div></footer>
 <dialog id="brief" aria-labelledby="briefheading">
   <div class="dlg-content">
     <div class="dlg-bar"><div class="eyebrow"><span class="slashes"></span>Project brief</div><button class="circle" data-close aria-label="Close"><i data-i="x"></i></button></div>
