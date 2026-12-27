@@ -15,7 +15,7 @@ const films={
   'digital-marketing':['#ffa977',campaign,6.9],
   'custom-software':['#8bd7ff',quote,3.46]
 };
-for(const face of ['sans','bold','mono']) GlobalFonts.registerFromPath('dist/assets/type/'+face+'.woff','Gen'+face);
+for(const face of ['sans','bold','mono']) GlobalFonts.registerFromPath('public/assets/type/'+face+'.woff','Gen'+face);
 const canvas=createCanvas(W,H),c=canvas.getContext('2d');
 let a,t,theta;
 const white='#f6f7fa',muted='#a8b0ba',line='#ffffff27',dark='#0b0d10';
@@ -183,7 +183,7 @@ function prototype(){
  layer(1-step(5.4),()=>{path([x,93,x,630],a,3);dot(x,93,7,a);dot(x,630,7,a)});
  layer(step(5.32)*(1-q),()=>pointer(729-73*step(5.72,.92),412+126*step(5.72,.92),sin(PI*q)))
 }
-const flight=require('../dist/flight.js');
+const flight=require('../src/graphics/flight.js');
 function race(){
  const p=step(.35,1.88),q=step(2.78,1.95),r=step(5.46,1.82);
  const x=-.58*p+1.04*q-.68*r;
@@ -223,7 +223,7 @@ function quote(){
 }
 async function render(id){
  const [color,fn,poster]=films[id];a=color;
- const file='dist/media/'+id;
+ const file='public/media/'+id;
  function frame(time){
   t=time;theta=t/SEC*TAU;c.setTransform(W/960,0,0,H/720,0,0);c.lineCap=c.lineJoin='round';background();layer(1,fn,fn===race?0:6*sin(theta));
  }

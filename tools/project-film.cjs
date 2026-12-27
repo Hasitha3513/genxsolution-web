@@ -1,8 +1,8 @@
 /* Render a silent, four-second chapter for each project with node tools/project-film.cjs */
 const {createCanvas,GlobalFonts,loadImage}=require('@napi-rs/canvas');
 const {spawn}=require('node:child_process'),{once}=require('node:events');
-const {concepts}=require('./projects.cjs');
-for(const face of ['sans','bold','mono'])GlobalFonts.registerFromPath('dist/assets/type/'+face+'.woff','Gen'+face);
+const {concepts}=require('../src/content/projects.js');
+for(const face of ['sans','bold','mono'])GlobalFonts.registerFromPath('public/assets/type/'+face+'.woff','Gen'+face);
 const W=1280,H=720,FPS=24,canvas=createCanvas(W,H),c=canvas.getContext('2d');
 const white='#fff',grey='#d1d5de',ink='#101523',dim='#ffffff21';
 const smooth=x=>Math.min(1,Math.max(x,0))**2*(3-2*Math.min(1,Math.max(x,0)));
@@ -10,7 +10,7 @@ const box=(x,y,w,h,r,col)=>{c.fillStyle=col;c.beginPath();c.roundRect(x,y,w,h,r)
 const txt=(s,x,y,size,col=white,face='sans',align='left',width=980)=>{c.font=size+'px Gen'+face;c.fillStyle=col;c.textAlign=align;c.fillText(s,x,y,width)};
 const dot=(x,y,r,col)=>box(x-r,y-r,2*r,2*r,r,col);
 const line=(x,y,w,h,col=dim)=>box(x,y,w,h,0,col);
-const tide=require('../dist/tide.js'),water=createCanvas(640,360);
+const tide=require('../src/graphics/tide.js').default,water=createCanvas(640,360);
 function screen(i,t,a,pic){
  const id=concepts[i][0];
  let k=smooth((t-.6)/2.6);
@@ -95,7 +95,7 @@ function frame(i,t,pic){
  screen(i,t,a,pic);
  for(let n=0;n<concepts.length;n++)box(80+n*70,641,64,3,1,n===i?a:n<i?'#fff9':'#fff4');
 }
-const flows=require('./flows.cjs');
+const flows=require('../src/content/flows.js').default;
 function tour(i,t,pic){
  const [id,,,,,cat,a]=concepts[i],data=flows[id];
  if(t<4){frame(i,t,pic);return}
@@ -111,14 +111,14 @@ function tour(i,t,pic){
  }
  line(80,625,1120,3,dim);line(80,625,1120*(t-4)/4,3,a)
 }
-require('fs').mkdirSync('dist/media/projects',{recursive:true});
+require('fs').mkdirSync('public/media/projects',{recursive:true});
 (async()=>{
  const encode=out=>spawn('ffmpeg',['-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgba','-s',W+'x'+H,'-r',String(FPS),'-i','pipe:0','-an','-c:v','libx264','-preset','veryfast','-threads','3','-crf','18','-pix_fmt','yuv420p','-movflags','+faststart',out],{stdio:['pipe','inherit','inherit']});
- const encoder=encode('dist/media/project-reel.mp4');
+ const encoder=encode('public/media/project-reel.mp4');
  const done=once(encoder,'close');
  for(const [i,[key]] of concepts.entries()){
-  const pic=await loadImage('dist/assets/projects/'+key+'.webp');
-  const film=encode('dist/media/projects/'+key+'.mp4'),finish=once(film,'close');
+  const pic=await loadImage('public/assets/projects/'+key+'.webp');
+  const film=encode('public/media/projects/'+key+'.mp4'),finish=once(film,'close');
   for(let n=0;n<FPS*8;n++){
    tour(i,n/FPS,pic);const buf=Buffer.from(canvas.data());
    if(n<FPS*4&&!encoder.stdin.write(buf))await once(encoder.stdin,'drain');

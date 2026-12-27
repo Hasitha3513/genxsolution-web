@@ -1,0 +1,31 @@
+{
+  "name": "genx-solutions",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "node --import tsx tools/build.jsx",
+    "preview": "vite preview",
+    "test": "npm run build && node --import tsx --test tests/*.test.* && node tools/validate.cjs",
+    "test:media": "node tools/validate.cjs --media",
+    "lint": "eslint src tools tests vite.config.js"
+  },
+  "dependencies": {
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "5.2.0",
+    "eslint": "9.39.5",
+    "eslint-plugin-react": "7.37.5",
+    "globals": "16.5.0",
+    "jsdom": "26.1.0",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
+    "vite": "7.3.8"
+  }
+}

@@ -1,0 +1,73 @@
+// Each page pairs a demonstration with a working, local example.
+export const labs = {
+  'web-applications': [
+    'booking',
+    'Plan a screening',
+    'Choose a room and a start time. See the duration, capacity and total before making a reservation.',
+    'Screening room',
+    'Hold session',
+  ],
+  'mobile-apps': [
+    'fleet',
+    'Deliver offline',
+    'Switch off the simulated network, mark a delivery complete and reconnect. The app keeps proof on the phone until it can sync.',
+    'Driver app',
+    'Complete delivery',
+  ],
+  'business-systems': [
+    'retail',
+    'Reserve stock',
+    'Allocate an order, then cancel it to release the units. See what the next customer can buy.',
+    'Warehouse',
+    'Reserve units',
+  ],
+  'ai-automation': [
+    'intelligence',
+    'Review the draft',
+    'Pick a sample request and review a suggested reply. This simulation uses prepared examples to show where a person makes the decision.',
+    'Support inbox',
+    'Approve draft',
+  ],
+  'cloud-integrations': [
+    'studio',
+    'Retry a delivery',
+    'Send an order to the ERP. Then retry with the same order reference. Check how many records exist after each attempt.',
+    'Orders API',
+    'Send order',
+  ],
+  'ui-ux-design': [
+    'workspace',
+    'Test a ticket layout',
+    'Switch the type size and check whether the ticket information and purchase action remain easy to read.',
+    'Type preview',
+    'Select pass',
+  ],
+  'iot-solutions': [
+    'devices',
+    'Control the climate',
+    'Change the simulated temperature. Disconnect the gateway to see the local fan rule keep working without the cloud.',
+    'Glasshouse 04',
+    'Simulate heatwave',
+  ],
+  'game-development': [
+    'play',
+    'Fly the canyon',
+    'Steer through three gates. Use the left and right keys, drag across the course or tap a lane to line up your craft.',
+    'Canyon flight',
+    'Start flight',
+  ],
+  'digital-marketing': [
+    'launch',
+    'Compare conversions',
+    'Each version gets 500 visits. Adjust the number of leads on page B to compare conversion rates with page A.',
+    'Campaign comparison',
+    'Reset comparison',
+  ],
+  'custom-software': [
+    'workspace',
+    'Price a booking',
+    'Choose a duration and prepare a quote at Rs. 600 per hour. Send it for simulated approval to lock the price.',
+    'Studio hire',
+    'Request approval',
+  ],
+}

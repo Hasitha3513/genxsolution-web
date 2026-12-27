@@ -1,13 +1,13 @@
 // Capture five playable scenes with the same renderers as the arcade.
 const fs=require('fs'),vm=require('vm'),{createCanvas,GlobalFonts}=require('@napi-rs/canvas');
-const {spawn}=require('child_process'),{once}=require('events'),Tide=require('../dist/tide.js');
+const {spawn}=require('child_process'),{once}=require('events'),Tide=require('../src/graphics/tide.js').default;
 const canvas=createCanvas(1280,720),ctx=canvas.getContext('2d'),stage=createCanvas(960,540);
-for(const f of ['bold','sans'])GlobalFonts.registerFromPath('dist/assets/type/'+f+'.woff','DM');
-const source=fs.readFileSync('dist/arcade.js','utf8');
+for(const f of ['bold','sans'])GlobalFonts.registerFromPath('public/assets/type/'+f+'.woff','DM');
+const source=fs.readFileSync('src/projects/arcade.js','utf8');
 const env={c:stage.getContext('2d'),range:n=>Array.from({length:n},(_,i)=>i),finish:()=>{}};
 vm.createContext(env);
 vm.runInContext(`let score=0,elapsed=0,sparks=[],keys={},model;
- ${source.slice(source.indexOf('const {min,'),source.indexOf('function pick('))}
+ ${source.slice(source.search(/const\s*\{\s*min,/),source.indexOf('function pick('))}
  ${source.slice(source.indexOf('function haze('),source.indexOf('function hud('))}
  function begin(i){
   elapsed=0;score=0;sparks=[];model=engines[i].init();
@@ -23,7 +23,7 @@ vm.runInContext(`let score=0,elapsed=0,sparks=[],keys={},model;
   engines[i].update(model,1/24);effects(1/24)
  }`,env);
 (async()=>{
- const encoder=spawn('ffmpeg',['-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgba','-s','1280x720','-r','24','-i','pipe:0','-an','-c:v','libx264','-threads','3','-preset','veryfast','-pix_fmt','yuv420p','-crf','18','-movflags','+faststart','dist/media/projects/game.mp4'],{stdio:['pipe','inherit','inherit']});
+ const encoder=spawn('ffmpeg',['-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgba','-s','1280x720','-r','24','-i','pipe:0','-an','-c:v','libx264','-threads','3','-preset','veryfast','-pix_fmt','yuv420p','-crf','18','-movflags','+faststart','public/media/projects/game.mp4'],{stdio:['pipe','inherit','inherit']});
  const done=once(encoder,'close'),names=['Tide Rush','Orbit Breaker','Canopy Run','Prism Pop','Neon Rally'];
  for(let i=0;i<5;i++){
   if(i)env.begin(i);

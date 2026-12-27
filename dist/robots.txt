@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://genx-solutions-motion-lab.black-grass-2345.chatgpt.site/sitemap.xml
